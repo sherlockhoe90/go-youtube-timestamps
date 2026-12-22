@@ -1,4 +1,4 @@
-name: GO Classes one-video test
+name: GO Classes caption check v2
 on:
   workflow_dispatch:
     inputs:
@@ -60,22 +60,61 @@ jobs:
                       if not buf or buf[-1]!=l:buf.append(l)
               return sorted(rows)
           import tempfile,subprocess
+          def fail(stage,reason):
+              msg=f'Caption check failed at {stage} — {reason}. No OpenAI calls.'
+              with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:print('### '+msg,file=f)
+              raise SystemExit(msg)
+          def run(root,stage,args):
+              cmd=[sys.executable,'-m','yt_dlp','--ignore-config','--js-runtimes','node','--no-playlist','--skip-download','--no-cache-dir','--no-progress','--ignore-no-formats-error','--socket-timeout','15','--extractor-retries','1','--retries','1']
+              try:p=subprocess.run(cmd+args,cwd=root,capture_output=True,text=True,errors='replace',timeout=120)
+              except subprocess.TimeoutExpired:fail(stage,'Request timed out')
+              lines=[line for line in p.stderr.splitlines() if line.strip()]
+              print(stage,'exit',p.returncode)
+              for line in lines[-5:]:
+                  line=re.sub(r'https?://\S+','[URL]',line)
+                  line=re.sub(r'(?i)(cookie|authorization|token|signature|password)\s*[:=].*','[redacted]',line)
+                  print('yt-dlp |',line[:350])
+              err=p.stderr.lower()
+              if '429' in err or 'too many requests' in err:fail(stage,'YouTube rate limit (429)')
+              if 'sign in' in err or 'not a bot' in err:fail(stage,'YouTube requires sign-in or verification')
+              if 'http error 403' in err and (p.returncode or not p.stdout):fail(stage,'YouTube denied access (403)')
+              if p.returncode:fail(stage,'yt-dlp exited '+str(p.returncode)+' — see yt-dlp log lines')
+              return p.stdout
           def process(k):
-              if not re.fullmatch('[a-zA-Z0-9_-]{11}',k):raise ValueError('Video ID invalid')
               with tempfile.TemporaryDirectory() as root:
-                  base=['yt-dlp','--ignore-config','--js-runtimes','node','--no-playlist','--skip-download','--no-cache-dir','--no-progress','--write-subs','--write-auto-subs','--sub-format','vtt','--sub-langs','en-orig,hi-orig,en,hi','--socket-timeout','15','--extractor-retries','1','--retries','1','--max-filesize','10M','-o','captions.%(ext)s','https://www.youtube.com/watch?v='+k]
-                  try:
-                      p=subprocess.run(base,cwd=root,capture_output=True,text=True,timeout=180)
-                      for lang in ['en-orig','hi-orig','en','hi']:
-                          path=Path(root)/('captions.'+lang+'.vtt')
-                          if path.exists() and 0<path.stat().st_size<10000000:
-                              txt=path.read_text(encoding='utf-8-sig')
-                              rows=timed(txt)
-                              if len(rows)<3:continue
-                              Path('lecture.vtt').write_text(txt,encoding='utf8')
-                              return lang,rows
-                  except subprocess.TimeoutExpired:raise SystemExit('Caption request timed out. No API usage.')
-                  raise SystemExit('No usable captions. Access restricted or subtitles unavailable. No API usage.')
+                  raw=run(root,'metadata',['--dump-single-json','https://www.youtube.com/watch?v='+k])
+                  try:info=json.loads(raw)
+                  except ValueError:fail('metadata','Invalid metadata response')
+                  if info.get('id')!=k:fail('metadata','Unexpected video ID')
+                  tracks=[]
+                  for kind in ['subtitles','automatic_captions']:
+                      group=info.get(kind) or {}
+                      print(kind,'track count',len(group))
+                      for code,formats in group.items():
+                          if not re.fullmatch(r'(en|hi)(-[A-Za-z0-9]+)*',code):continue
+                          for ext in ['vtt','srt','json3']:
+                              if any(x.get('ext')==ext for x in formats):
+                                  tracks.append((kind=='automatic_captions',not code.endswith('-orig'),code.startswith('hi'),code,ext))
+                                  break
+                  if not tracks:fail('track selection','No usable English or Hindi tracks returned')
+                  auto,_,_,lang,ext=min(tracks)
+                  print('Selected',lang,ext,'automatic' if auto else 'manual')
+                  Path(root,'info.json').write_text(raw,encoding='utf8')
+                  run(root,'subtitle fetch',['--load-info-json','info.json','--write-auto-subs' if auto else '--write-subs','--sub-langs',lang,'--sub-format',ext,'-o','captions.%(ext)s'])
+                  files=list(Path(root).glob('captions.*.'+ext))
+                  if len(files)!=1:fail('subtitle fetch','No completed subtitle file')
+                  path=files[0]
+                  if not 0<path.stat().st_size<=20000000:fail('file check','Empty or oversized file')
+                  txt=path.read_text(encoding='utf-8-sig')
+                  if ext=='json3':
+                      try:
+                          events=json.loads(txt)['events']
+                          txt='\n'.join(stamp(e['tStartMs']//1000)+' '+''.join(s.get('utf8','') for s in e['segs']).strip() for e in events if e.get('segs'))
+                      except (ValueError,KeyError,TypeError):fail('parser','Invalid JSON3 captions')
+                  rows=timed(txt)
+                  if len(rows)<3:fail('parser',f'Only {len(rows)} timed cues in {ext}')
+                  Path('lecture.vtt').write_text(txt,encoding='utf8')
+                  return lang,rows
           k=vid(os.environ['PILOT_URL'])
           if not k:raise SystemExit('Invalid YouTube URL')
           lang,rows=process(k)
