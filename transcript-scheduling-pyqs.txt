@@ -1,0 +1,8944 @@
+00:02 foreign
+00:31 
+
+00:31 I hope you can hear me right
+00:34 
+
+00:34 let me quickly look if you can hear me
+00:36 
+
+00:36 or there is some problem
+00:41 
+
+00:41 so today we are going to start uh like
+00:44 
+
+00:44 with some of the questions from the
+00:47 
+
+00:47 scheduling right
+00:49 
+
+00:49 okay so let me please confirm uh can you
+00:53 
+
+00:53 please confirm that if I am audible or
+00:55 
+
+00:55 there is some problem
+00:60 
+
+00:60 great so I think everything is fine so
+01:03 
+
+01:03 let's just get started
+01:05 
+
+01:05 uh those who are watching uh watching me
+01:07 
+
+01:07 first time let me quickly introduce that
+01:09 
+
+01:09 who I am and then we will proceed
+01:11 
+
+01:11 further right
+01:12 
+
+01:12 great
+01:13 
+
+01:13 so I'm Sachin and as you can see here I
+01:18 
+
+01:18 have done my masters from ISC Bangalore
+01:19 
+
+01:19 and um currently I am co-founder and
+01:22 
+
+01:22 instructor at go classes I have also
+01:25 
+
+01:25 work at Amazon as an applied scientist
+01:26 
+
+01:26 I've achieved already in 33 in Gate
+01:29 
+
+01:29 computer science okay
+01:31 
+
+01:31 so uh if you have not watched any of the
+01:34 
+
+01:34 previous lecture that is completely fine
+01:35 
+
+01:35 which means that uh any lecture related
+01:38 
+
+01:38 to thread or scheduling or the system
+01:40 
+
+01:40 call and all so today is a completely
+01:42 
+
+01:42 new topic which is scheduling right
+01:45 
+
+01:45 uh now let's just get started
+01:48 
+
+01:48 that what we are going to study today
+01:50 
+
+01:50 right
+01:51 
+
+01:51 okay so let me uh let me just adjust my
+01:56 
+
+01:56 screen little bit
+02:03 
+
+02:03 okay
+02:04 
+
+02:04 so now let's let's get started so before
+02:07 
+
+02:07 that let me just give you the few the
+02:10 
+
+02:10 quick introduction about about the
+02:12 
+
+02:12 things in uh in the scheduling which
+02:14 
+
+02:14 means that uh that what is a turnaround
+02:17 
+
+02:17 time what is a wait time what is your
+02:19 
+
+02:19 response time and all right so suppose
+02:21 
+
+02:21 we have three processors a b and c right
+02:24 
+
+02:24 suppose we have three processors which
+02:25 
+
+02:25 are a b and c and now uh we want to
+02:28 
+
+02:28 basically uh have let's suppose that
+02:31 
+
+02:31 there is some scheduling that we we have
+02:32 
+
+02:32 done and then we want to check what are
+02:35 
+
+02:35 the turnaround times and what are the
+02:36 
+
+02:36 waiting time for for these these three
+02:39 
+
+02:39 processes right so considering that
+02:41 
+
+02:41 process is a then let's suppose this is
+02:43 
+
+02:43 the some scheduling that I have then
+02:45 
+
+02:45 wait time is basically a time that the
+02:48 
+
+02:48 process is not getting executed on CPU
+02:50 
+
+02:50 right so generally we Define the wait
+02:52 
+
+02:52 time as of waiting in the
+02:54 
+
+02:54 ready queue
+02:57 
+
+02:57 waiting in the
+03:01 
+
+03:01 radio
+03:04 
+
+03:04 right so this is uh this is what this is
+03:07 
+
+03:07 how we Define the wait time generally
+03:10 
+
+03:10 I hope that is fine to everyone
+03:12 
+
+03:12 now uh now the response time is the time
+03:15 
+
+03:15 when we submit a job and let's suppose
+03:18 
+
+03:18 I'm submitting a job at time equal to
+03:19 
+
+03:19 zero and the time difference between
+03:21 
+
+03:21 submitting a job and then the process is
+03:24 
+
+03:24 actually getting started so 4A it is 0
+03:26 
+
+03:26 because I'm submitting it and
+03:28 
+
+03:28 immediately I'm starting with a and
+03:29 
+
+03:29 turnaround time is basically the total
+03:31 
+
+03:31 time of execution after the submission
+03:33 
+
+03:33 uh like I'm like this the arrival time
+03:36 
+
+03:36 from the arrival time till the
+03:38 
+
+03:38 completion time this is called
+03:39 
+
+03:39 turnaround time right so for B this is
+03:42 
+
+03:42 the scenario which means turnaround time
+03:44 
+
+03:44 for B is let's suppose everyone is is
+03:46 
+
+03:46 submitted at time equal to zero right
+03:47 
+
+03:47 let's suppose every process has came at
+03:50 
+
+03:50 time equal to zero now uh the turnaround
+03:53 
+
+03:53 time for B will be lessons it is also
+03:55 
+
+03:55 submitted at a time equal to zero so it
+03:57 
+
+03:57 has it has arrived here right so uh from
+04:00 
+
+04:00 here till it get completed it has
+04:02 
+
+04:02 completed here so that's called
+04:04 
+
+04:04 turnaround time
+04:05 
+
+04:05 right let me know if that terminology is
+04:08 
+
+04:08 killed everyone now wait time is at time
+04:10 
+
+04:10 when B is not getting executed so B is
+04:12 
+
+04:12 not getting executed at this moment and
+04:14 
+
+04:14 also for for these moments right so this
+04:17 
+
+04:17 is called wait time and response time is
+04:19 
+
+04:19 the time which is basically uh some
+04:22 
+
+04:22 smaller part of the wait time which
+04:24 
+
+04:24 means that response damage a time where
+04:26 
+
+04:26 I submit a process and till it get it
+04:29 
+
+04:29 get a status execution that's called the
+04:31 
+
+04:31 response time
+04:33 
+
+04:33 okay so these are the few times that we
+04:36 
+
+04:36 have ah in the scheduling yeah there are
+04:39 
+
+04:39 completion time and all so at the
+04:41 
+
+04:41 lecture proceed we will uh we might go
+04:43 
+
+04:43 to some other timings also let me know
+04:45 
+
+04:45 if that's fine to everyone
+04:47 
+
+04:47 okay so these are the few times that we
+04:50 
+
+04:50 have in the scheduling
+04:52 
+
+04:52 now let's just uh similarly for C if I
+04:56 
+
+04:56 if I just recall recordly for the C then
+04:58 
+
+04:58 this is the turnaround time because I
+04:59 
+
+04:59 have submitted C here and then I have
+05:01 
+
+05:02 got c c at this moment I mean c c has
+05:04 
+
+05:04 finished here so this way this is called
+05:06 
+
+05:06 the total turnaround time for C what is
+05:08 
+
+05:08 the wait time C is waiting here C is
+05:10 
+
+05:10 waiting here C is waiting here C is
+05:11 
+
+05:11 waiting here that's why this is called
+05:12 
+
+05:12 wait time because C is not getting
+05:14 
+
+05:14 executed here and here response time is
+05:16 
+
+05:16 some smaller part of the wait time which
+05:18 
+
+05:18 means the initial wait time is called
+05:19 
+
+05:19 response time okay
+05:22 
+
+05:22 cool now let me just recall you a few of
+05:26 
+
+05:26 the ah few of the terminologies uh or
+05:28 
+
+05:28 few of the scheduling algorithms that we
+05:29 
+
+05:29 have first scheduling was the fcfs that
+05:33 
+
+05:33 that is very simple so I have not
+05:34 
+
+05:34 written written that here now let's
+05:36 
+
+05:36 let's see the next scheduling algorithm
+05:38 
+
+05:38 which is called sjf so test job first so
+05:42 
+
+05:42 uh shortage of first means like you will
+05:44 
+
+05:44 be having uh the all the worst time and
+05:47 
+
+05:47 then you will be scheduling based on the
+05:48 
+
+05:48 shortest shortest job right and what is
+05:51 
+
+05:51 the advantage of this advantage of this
+05:53 
+
+05:53 particular scheduling algorithm is that
+05:55 
+
+05:55 I mean that can be mathematically proven
+05:57 
+
+05:57 but currently I'm just writing it it
+05:58 
+
+05:58 achieves minimum average waiting time
+06:00 
+
+06:00 for given set of process okay so sjf is
+06:04 
+
+06:04 optimal in the sense that it achieves
+06:06 
+
+06:06 minimum waiting time
+06:07 
+
+06:07 what is the disadvantage the the main
+06:10 
+
+06:10 disadvantage of this particular
+06:11 
+
+06:11 algorithm is that we do not know the uh
+06:14 
+
+06:14 like brush time in the in the advance
+06:17 
+
+06:17 which means whenever you are submitting
+06:18 
+
+06:18 so this algorithm
+06:22 
+
+06:22 requires
+06:26 
+
+06:26 us to know
+06:28 
+
+06:28 worst time in advance
+06:35 
+
+06:35 right let me know if that is killed
+06:37 
+
+06:38 everyone like why it is requiring the
+06:39 
+
+06:39 worst time in the advance
+06:41 
+
+06:41 so that is that that is very simple
+06:42 
+
+06:42 because why it is required because uh
+06:45 
+
+06:45 like the decision is made on this
+06:46 
+
+06:46 criteria only that what is the worst
+06:48 
+
+06:48 time right so that's that is why like it
+06:50 
+
+06:50 requires the worst time in there once so
+06:52 
+
+06:52 that's called uh HF now let's just see
+06:56 
+
+06:56 that how it is basically predicting so
+06:58 
+
+06:58 uh obviously uh like practically it is
+07:00 
+
+07:00 not possible right I mean practically
+07:03 
+
+07:03 knowing the worst time in the advance is
+07:04 
+
+07:04 not possible for the all all the all the
+07:07 
+
+07:07 process that are coming which means
+07:09 
+
+07:09 whenever you are submitting a process
+07:10 
+
+07:10 you do not know at what what time it is
+07:12 
+
+07:12 going to take so practically
+07:17 
+
+07:17 it might not be possible
+07:25 
+
+07:25 so hence I need to predict the watch
+07:27 
+
+07:27 time right so let's just see how to
+07:29 
+
+07:29 predict
+07:33 
+
+07:33 in worst times
+07:35 
+
+07:35 right let's just see how to bet it first
+07:37 
+
+07:37 time
+07:38 
+
+07:38 so suppose that I want to predict some
+07:40 
+
+07:40 worst time and let's suppose that uh I
+07:43 
+
+07:43 have already run few processes which
+07:44 
+
+07:44 means let's suppose that I have run few
+07:47 
+
+07:47 processes and now I want to run I want
+07:49 
+
+07:49 to predict the watch time for the new
+07:51 
+
+07:51 process let's suppose this is for P5
+07:52 
+
+07:52 okay so these are the few processes that
+07:55 
+
+07:55 I have already done maybe let me just
+07:56 
+
+07:56 name them as P1 to P4 okay so let's just
+07:59 
+
+07:59 say that I have already run P1 P2 P3 P4
+08:02 
+
+08:02 and maybe some P5 okay so suppose that
+08:04 
+
+08:04 P1 I have already run P2 I have already
+08:07 
+
+08:07 run P3 I have already run P4 I have
+08:09 
+
+08:09 already run maybe P5 also I already know
+08:12 
+
+08:12 now there are some new process P6 that I
+08:14 
+
+08:14 want to run and I want to predict the
+08:15 
+
+08:15 watch time for this P6 okay suppose this
+08:18 
+
+08:18 is my current problem statement
+08:20 
+
+08:20 and for this let's suppose that the bus
+08:22 
+
+08:22 time for earlier the for P1 P2 P3 P4 P5
+08:26 
+
+08:26 that I have already done are following
+08:28 
+
+08:28 which means that let's suppose this is
+08:30 
+
+08:30 this has run from 0 to 4 maybe this is
+08:32 
+
+08:32 four to six six to ten maybe 10 to 15
+08:35 
+
+08:35 something like this right so let's
+08:36 
+
+08:36 suppose these are the first time that I
+08:38 
+
+08:38 already have which is let's suppose this
+08:39 
+
+08:39 is 15 to 20 and currently we are here
+08:42 
+
+08:42 okay currently
+08:46 
+
+08:46 we are here
+08:48 
+
+08:48 you're getting my point so what I'm
+08:50 
+
+08:50 saying is that we want to predict the
+08:52 
+
+08:52 inverse time for this P6 and I already
+08:54 
+
+08:54 know some history this is my problem
+08:56 
+
+08:56 statement at at present right so now
+08:59 
+
+08:59 let's just see how can we predict the
+09:01 
+
+09:01 first time given that we know a few of
+09:03 
+
+09:03 the bus times right so let's just see
+09:05 
+
+09:05 this
+09:06 
+
+09:06 so suppose that I do a simple averaging
+09:08 
+
+09:08 so I say that the new bus time that I am
+09:10 
+
+09:10 going to have okay the next bus time
+09:16 
+
+09:16 is let's suppose I'm saying is total
+09:19 
+
+09:19 watch time so till now I have seen the
+09:20 
+
+09:20 worst time of 4 and then uh the first
+09:22 
+
+09:22 time of uh two like four two four five
+09:25 
+
+09:25 and five so suppose uh if I just take
+09:27 
+
+09:27 four two four five and five some average
+09:29 
+
+09:29 of this divide by how many processes are
+09:32 
+
+09:32 there these are the five processors so
+09:33 
+
+09:33 it has taken the four four verse name it
+09:35 
+
+09:35 has taken two it is taken again four it
+09:37 
+
+09:37 has taken five it has taken five so
+09:39 
+
+09:39 let's suppose these are the first time
+09:40 
+
+09:40 that I have had earlier I take the
+09:42 
+
+09:42 average of the those all so how much it
+09:44 
+
+09:44 will be I think it will come out to be
+09:46 
+
+09:46 four right so it will be 4. I hope that
+09:49 
+
+09:49 is fine to everyone so what I am doing I
+09:51 
+
+09:51 am taking the average uh average of all
+09:53 
+
+09:53 the bus time till now
+09:54 
+
+09:54 which means what I am saying that uh
+09:57 
+
+09:57 according to me okay according to me
+09:59 
+
+09:59 that P6 will run for four okay so I am
+10:02 
+
+10:02 saying that according
+10:04 
+
+10:04 to my prediction
+10:12 
+
+10:12 P6 will run
+10:15 
+
+10:15 four unit of time because that's that's
+10:18 
+
+10:18 what I have predicted
+10:20 
+
+10:20 but maybe it is not necessary that what
+10:22 
+
+10:22 you have predicted is is need not to be
+10:24 
+
+10:24 uh 100 True less suppose that P6 is
+10:27 
+
+10:27 running 10 unit of time okay it could be
+10:29 
+
+10:29 anything
+10:30 
+
+10:30 I hope you are with me so what I did I
+10:33 
+
+10:33 took the average of previous or Worse
+10:34 
+
+10:35 times and then I'm saying that maybe the
+10:36 
+
+10:36 P6 will run uh four four units of time
+10:38 
+
+10:38 but uh let's suppose in actual it is
+10:40 
+
+10:41 running the 10 10 unit of times that's
+10:43 
+
+10:43 perfectly fine no problem now or now I
+10:46 
+
+10:46 want to predict for p7 right for p7 so I
+10:48 
+
+10:48 will say let me take the average till
+10:50 
+
+10:50 this point which is 4 plus 2 plus 4 plus
+10:52 
+
+10:52 5 plus 5 plus 10 divided by 6. so I will
+10:56 
+
+10:56 take uh average of all to predict for p
+10:59 
+
+10:59 seven now let's suppose this is 30 upon
+11:01 
+
+11:01 6 which is 5 right so it is coming up to
+11:04 
+
+11:04 five now I am saying that according to
+11:05 
+
+11:05 me
+11:07 
+
+11:07 according
+11:09 
+
+11:09 to my prediction
+11:15 
+
+11:15 p7 will run
+11:18 
+
+11:18 5 unit of time right so that's how I'm
+11:21 
+
+11:21 predicting the watch time let me know
+11:22 
+
+11:22 that is fine to everyone
+11:24 
+
+11:24 okay let me know if there is any any
+11:26 
+
+11:26 issue in this
+11:28 
+
+11:28 now let's just see that what actually
+11:32 
+
+11:32 happens which means that I mean this is
+11:34 
+
+11:34 my prediction and that like actually it
+11:38 
+
+11:38 might be it might be different from my
+11:40 
+
+11:40 prediction but let's just see some graph
+11:42 
+
+11:42 which will which will help us to tell
+11:44 
+
+11:44 that uh that in fact like how much I am
+11:47 
+
+11:47 good with my prediction which means I am
+11:49 
+
+11:49 doing some predictions but how good my
+11:51 
+
+11:51 predictions are let's just see some
+11:53 
+
+11:53 graph right so this is a graph which is
+11:55 
+
+11:55 telling me that how good my predictions
+11:56 
+
+11:56 are so generally if I am doing this kind
+11:58 
+
+11:58 of prediction okay so generally let's
+12:00 
+
+12:00 suppose I am saying that this is this is
+12:03 
+
+12:03 the CPU verse which means that this is
+12:05 
+
+12:05 the actual thing that is happening okay
+12:07 
+
+12:07 this is the real okay this squares are
+12:09 
+
+12:09 real real uh times this is what I
+12:12 
+
+12:12 predicted so initially initially let's
+12:14 
+
+12:14 suppose a predictor 10 but real it it
+12:16 
+
+12:16 really it was six but then I predicted
+12:18 
+
+12:18 uh then I predicted somewhere uh for
+12:20 
+
+12:20 this somewhere near to Let's suppose uh
+12:23 
+
+12:23 for for this I I predicted let's suppose
+12:25 
+
+12:25 eight but but it was actually four right
+12:28 
+
+12:28 then I put then I predicted let's
+12:30 
+
+12:30 suppose six but and then then it was
+12:32 
+
+12:32 actually six only so this is the this is
+12:34 
+
+12:34 the initial my guess these are the
+12:36 
+
+12:36 guesses I guess for eight but okay so
+12:39 
+
+12:39 let's suppose initially in any sorry
+12:41 
+
+12:41 initially my guess is 10 okay so it is
+12:43 
+
+12:43 it is uh initial so let's not worry
+12:46 
+
+12:46 about it but then I guess for eight but
+12:48 
+
+12:48 the uh but the actual was six right and
+12:52 
+
+12:52 then I guess for six but the actual was
+12:53 
+
+12:53 four I guess for six see here I guess
+12:56 
+
+12:56 for six but the actual was four and then
+12:58 
+
+12:58 I guess for six but the actual is also
+13:00 
+
+13:00 six and then I guess for four then I
+13:03 
+
+13:03 then I maybe guess for four right maybe
+13:05 
+
+13:05 my guess is somewhere here I'm guessing
+13:07 
+
+13:07 for four but the actual was five so some
+13:09 
+
+13:09 something like this right and which
+13:11 
+
+13:11 means that what I am doing I am making
+13:13 
+
+13:13 an average but the good things to note
+13:16 
+
+13:16 here is that that my uh my prediction
+13:19 
+
+13:19 which I am doing and the real thing is
+13:21 
+
+13:21 actually getting closer and closer so
+13:22 
+
+13:22 see it is exactly same here it is it is
+13:24 
+
+13:24 little bit different but yeah mostly it
+13:26 
+
+13:26 is same so it is it is same so now if
+13:28 
+
+13:28 you see that if I'm after some some
+13:30 
+
+13:30 point in time if my if my CPU is giving
+13:34 
+
+13:34 me giving me some you know let's suppose
+13:36 
+
+13:36 the CPU bust is let's suppose 13 and 13
+13:38 
+
+13:38 then I'm getting closer to closer my uh
+13:40 
+
+13:41 real thing if I'm predicting this way
+13:42 
+
+13:42 then I'm getting closer and closure so
+13:44 
+
+13:44 that's how I'm predicting so that's
+13:45 
+
+13:45 called The Running average right running
+13:47 
+
+13:47 average means you you are taking the
+13:49 
+
+13:49 average every time you are taking the
+13:51 
+
+13:51 average of of all the things every time
+13:53 
+
+13:53 that's called The Running average
+13:55 
+
+13:55 so I am doing a running average
+13:59 
+
+13:59 okay
+14:01 
+
+14:01 but uh there is some formula using which
+14:03 
+
+14:03 basically we if we do the predictions
+14:05 
+
+14:05 let's just see that what is that formula
+14:07 
+
+14:07 okay uh so what we do uh let me just
+14:11 
+
+14:11 tell you what we do so initially let's
+14:13 
+
+14:13 suppose that times uh these are the real
+14:15 
+
+14:15 times those times are let's suppose T1
+14:17 
+
+14:17 okay T2 something like this which means
+14:20 
+
+14:20 CPU uh CPU must uh bust for the
+14:24 
+
+14:24 processors for T1 T2 okay for P1 P1 has
+14:27 
+
+14:27 run for T1 time P2 has done for T2 time
+14:29 
+
+14:29 something like this right and I want to
+14:30 
+
+14:30 predict for P3 then what will I do can
+14:33 
+
+14:33 anyone tell me if I want to predict for
+14:34 
+
+14:34 P3
+14:35 
+
+14:35 I will just take the average isn't it I
+14:38 
+
+14:38 will just take the average of T1 and T2
+14:41 
+
+14:41 so uh for P3 if I want to predict then I
+14:43 
+
+14:44 will say I will just take the average of
+14:45 
+
+14:45 T1 T2 and I will see the T3 P3 will run
+14:48 
+
+14:48 for this much time okay so what we do we
+14:51 
+
+14:51 will we will be keep keep on taking the
+14:53 
+
+14:53 average so let's suppose that there are
+14:54 
+
+14:54 uh you know few few processors maybe T3
+14:57 
+
+14:57 this is T4 maybe this is T5 there are
+14:60 
+
+14:60 few processes that has already run maybe
+15:02 
+
+15:02 this is P3 P4 P5 now I want to predict
+15:05 
+
+15:05 for P6 can anyone tell me what will the
+15:07 
+
+15:07 answer for P6 if I want to predict let's
+15:09 
+
+15:09 suppose the prediction I am calling it
+15:11 
+
+15:11 S6 which is basically T1 plus T2 plus T3
+15:15 
+
+15:15 plus T4 plus T5 upon 5 right is this
+15:19 
+
+15:19 killer to everyone if I'm predicting for
+15:21 
+
+15:21 the uh for the next process which is uh
+15:23 
+
+15:23 which is uh like which is P6 then this
+15:27 
+
+15:27 is my prediction for P6 but now let's
+15:30 
+
+15:30 let's assume that my P6 is not actually
+15:33 
+
+15:33 running for this much time my P6 is
+15:35 
+
+15:35 running for T6 type okay this this is my
+15:38 
+
+15:38 P6
+15:41 
+
+15:41 now I want to predict for uh for uh
+15:43 
+
+15:43 let's suppose p7 now what will the
+15:45 
+
+15:45 answer for prediction for p7 this is the
+15:47 
+
+15:47 prediction for p7 right I mean I'm
+15:49 
+
+15:50 predicting but it need not to be 100
+15:52 
+
+15:52 true so that's why uh like I will I will
+15:55 
+
+15:55 be doing something like this so that's
+15:56 
+
+15:56 that's what I my production was for P6
+15:58 
+
+15:58 my prediction for P6
+16:02 
+
+16:02 for P6 this is my prediction for
+16:10 
+
+16:10 p7
+16:12 
+
+16:12 right so these are these are our
+16:14 
+
+16:14 predictions but need not to be it need
+16:16 
+
+16:16 not to be true which means that in
+16:18 
+
+16:18 reality these are my predictions but in
+16:20 
+
+16:20 reality what is the answer the uh answer
+16:22 
+
+16:22 was T6 I mean it has actually done for
+16:24 
+
+16:24 T6 and let's suppose it has run 47. but
+16:27 
+
+16:27 that is fine right I mean I do not not
+16:30 
+
+16:30 have to worry about the reality I'm just
+16:31 
+
+16:31 saying that okay these are these were my
+16:33 
+
+16:33 predictions right so anyway
+16:36 
+
+16:36 now ah going further so basically let me
+16:40 
+
+16:40 just remove this
+16:44 
+
+16:44 okay so I hope you understood that how
+16:47 
+
+16:47 we are calculating S6 and cs7
+16:48 
+
+16:48 interestingly can you just tell you what
+16:51 
+
+16:51 is the relationship between Xs and XML
+16:54 
+
+16:54 can you just put this T1 plus T this
+16:57 
+
+16:57 whole value H5 into S6 can you put this
+16:60 
+
+16:60 this whole value as 5 into axis which
+17:02 
+
+17:02 means it is 5 into S6
+17:04 
+
+17:04 plus T6 divided by 6 isn't it
+17:08 
+
+17:08 which means I want to drive a
+17:10 
+
+17:10 relationship between S6 and S7 and why I
+17:13 
+
+17:13 want I'm doing this like you will get to
+17:15 
+
+17:15 know like why I'm doing this so
+17:16 
+
+17:16 basically uh I okay maybe I can just uh
+17:21 
+
+17:21 you know minimize this little bit and
+17:24 
+
+17:24 then I can do the calculation here only
+17:25 
+
+17:26 so basically if I if I write this S7
+17:28 
+
+17:28 then I can write this S7 actually
+17:30 
+
+17:30 something like this which is 5 into S6
+17:32 
+
+17:32 plus T6 right
+17:36 
+
+17:36 isn't it or maybe uh maybe I can just
+17:38 
+
+17:38 say maybe S7 equal to
+17:41 
+
+17:41 as seven is equal to 5 upon 6 into S6
+17:45 
+
+17:45 plus 1 upon 6 into T6
+17:48 
+
+17:48 is this okay to everyone so what does
+17:50 
+
+17:50 this equation says this equation is
+17:52 
+
+17:52 saying actually I want to take the
+17:53 
+
+17:53 running average this equation is saying
+17:55 
+
+17:55 that uh this S6 that I actually
+17:58 
+
+17:58 predicted was S6 I am giving the 5x6
+18:01 
+
+18:01 weightage to S6 and 1 by 6 weight is 236
+18:04 
+
+18:04 what is X6 S6 is my prediction for the
+18:07 
+
+18:07 process 6. T6 is the real uh for the
+18:10 
+
+18:10 process six right
+18:12 
+
+18:12 so this is what I'm doing essentially if
+18:15 
+
+18:15 I'm taking keep on taking the average so
+18:16 
+
+18:17 in fact if I just you know maybe uh like
+18:20 
+
+18:20 let me just copy this if I just
+18:21 
+
+18:21 generalize this you can say
+18:26 
+
+18:26 okay so if I if I just generalize this
+18:28 
+
+18:28 you can say that s n plus 1 if I'm
+18:31 
+
+18:31 predicting for uh for the next n plus
+18:33 
+
+18:33 one then what I'm doing I'm giving some
+18:35 
+
+18:35 wettest weightage to what I predicted
+18:37 
+
+18:37 for the earlier uh for the earlier
+18:39 
+
+18:39 process and what was the reality for the
+18:41 
+
+18:41 earlier process so I am giving some
+18:42 
+
+18:42 different different weightage and what
+18:44 
+
+18:44 is that weightage I'm giving here can
+18:45 
+
+18:45 Redmond generalize this
+18:51 
+
+18:51 so uh n value here is I think 6 so I can
+18:55 
+
+18:55 say if n value is 6 so n minus 1 upon n
+18:57 
+
+18:57 and then 1 upon n so I am giving some
+18:60 
+
+18:60 weightage to uh to SN and t n
+19:03 
+
+19:03 which means for my next prediction I am
+19:05 
+
+19:05 saying see uh this is the way it is to
+19:07 
+
+19:07 what I have just predicted right and
+19:09 
+
+19:09 this is the weightage to what I what was
+19:11 
+
+19:11 in reality
+19:13 
+
+19:13 now tell me I am giving more weightage
+19:16 
+
+19:16 to whom what I just predicted or what
+19:18 
+
+19:18 was the Realty
+19:20 
+
+19:20 I'm giving the more it is to what I just
+19:22 
+
+19:22 predicted right
+19:24 
+
+19:24 but it need not to be always true which
+19:27 
+
+19:27 means I might not want to give to the
+19:30 
+
+19:30 give more weightage to the to the to the
+19:33 
+
+19:33 prediction and versus the reality so in
+19:36 
+
+19:36 general what I can say like this is
+19:38 
+
+19:38 basically the running average this is
+19:40 
+
+19:40 called Running average
+19:43 
+
+19:43 in general I can say that instead of
+19:45 
+
+19:45 giving this much this much uh like
+19:48 
+
+19:48 weightage I can say Alpha into SN or
+19:51 
+
+19:51 maybe 1 minus Alpha whatever you want to
+19:53 
+
+19:53 write right either you can now you you
+19:55 
+
+19:55 write alpha or you write one minus Alpha
+19:56 
+
+19:56 does not matter so let me write 1 minus
+19:58 
+
+19:58 Alpha I mean 1 will be 1 minus Alpha and
+20:01 
+
+20:01 another will be just Alpha right
+20:02 
+
+20:02 something like this so I am saying that
+20:04 
+
+20:04 okay this much is I can give basically I
+20:08 
+
+20:08 am here I am given the fixed weightage
+20:10 
+
+20:10 right this is a fixed weightage but
+20:11 
+
+20:11 instead of that I can actually vary the
+20:13 
+
+20:13 weightage and that's that's where I'm
+20:15 
+
+20:15 using uh like this is the formula we use
+20:17 
+
+20:17 for the SGA for the prediction of the
+20:20 
+
+20:20 next job let me know if that is fine to
+20:22 
+
+20:22 everyone
+20:24 
+
+20:24 right
+20:26 
+
+20:26 so I hope that is clear right
+20:28 
+
+20:28 cool so this is the weightage we are
+20:30 
+
+20:30 giving
+20:31 
+
+20:31 now do you want to just unroll this
+20:33 
+
+20:33 formula little bit more and let's just
+20:34 
+
+20:34 see that what what this formula actually
+20:36 
+
+20:36 doing right so let's just see that what
+20:38 
+
+20:38 this formula is actually doing
+20:42 
+
+20:42 so this is the formula let me do one
+20:44 
+
+20:44 thing let me just unroll this formula
+20:46 
+
+20:46 little bit right so this x n plus 1 will
+20:49 
+
+20:49 be if I just unroll this so what will be
+20:52 
+
+20:52 the SN can you just tell me what will
+20:53 
+
+20:53 the SN will be 1 minus Alpha into s n
+20:58 
+
+20:58 minus 1 plus Alpha into t n minus 1.
+21:01 
+
+21:01 and what will the s n minus 1 as n minus
+21:04 
+
+21:04 1 will be 1 minus Alpha into s n minus 2
+21:08 
+
+21:08 plus Alpha into t n minus
+21:11 
+
+21:11 uh 2 right
+21:14 
+
+21:14 now let's just put okay this is let's
+21:16 
+
+21:16 suppose equation number one this is
+21:18 
+
+21:18 equation number two I don't know if I'm
+21:19 
+
+21:19 making it complicated uh but I just
+21:21 
+
+21:21 wanted to analyze this let me know if
+21:23 
+
+21:23 I'm making it complicated and if you are
+21:24 
+
+21:24 not interested in this analysis I can
+21:27 
+
+21:27 just skip it maybe or maybe I can just
+21:28 
+
+21:28 quickly spend uh one or two minutes just
+21:31 
+
+21:31 to show you some interesting analysis
+21:33 
+
+21:33 right so okay just coming up with this
+21:35 
+
+21:35 so let's just put the values s n plus 1
+21:37 
+
+21:38 equal to 1 minus Alpha into what is the
+21:40 
+
+21:40 value of s n let's just put the whole
+21:41 
+
+21:41 value which is 1 minus Alpha
+21:45 
+
+21:45 1 minus Alpha into s n minus 1 plus
+21:48 
+
+21:48 Alpha into t n minus 1 plus Alpha t n
+21:51 
+
+21:51 right so it will be basically 1 minus
+21:54 
+
+21:54 Alpha square into s n minus 1 plus 1
+21:57 
+
+21:57 Alpha into 1 minus Alpha t n minus 1
+22:01 
+
+22:01 plus Alpha t n
+22:04 
+
+22:04 okay
+22:05 
+
+22:05 now suppose uh if I if I further uh
+22:09 
+
+22:09 further you know expand this s n minus 1
+22:10 
+
+22:11 if I further this further expand this s
+22:13 
+
+22:13 n minus 1 then what you will be getting
+22:18 
+
+22:18 so I hope uh till now things are fine
+22:20 
+
+22:20 but if I further expand this s n minus 1
+22:22 
+
+22:22 then there will be uh let me just uh
+22:25 
+
+22:25 paste that formula then you will be
+22:26 
+
+22:26 getting something like this right
+22:29 
+
+22:29 see here
+22:31 
+
+22:31 if I keep on expanding then you will be
+22:33 
+
+22:33 getting some something like this which
+22:34 
+
+22:34 means you will see your s n plus 1 is
+22:36 
+
+22:36 equal to Alpha into T N See Alpha into t
+22:38 
+
+22:38 n plus Alpha into Alpha minus 1 into 10
+22:41 
+
+22:41 minus 1 something like this plus Alpha
+22:43 
+
+22:43 into Alpha minus 1 square into 10 minus
+22:46 
+
+22:46 2 something like this right and finally
+22:47 
+
+22:47 you will be getting some one equation
+22:49 
+
+22:49 which is like this so basically how I
+22:52 
+
+22:52 come up with this equation I am saying I
+22:54 
+
+22:54 am giving alpha or 1 minus Alpha
+22:56 
+
+22:56 weightage to SN and then I am giving
+22:58 
+
+22:58 Alpha weightage to t n and then this was
+23:01 
+
+23:01 SN plus 1 that's that's what I am doing
+23:02 
+
+23:02 but I just wanted to have a closer look
+23:04 
+
+23:04 on this these two formulas are actually
+23:06 
+
+23:06 same it's not like these two formulas
+23:08 
+
+23:08 are different these two formulas are
+23:09 
+
+23:09 exactly same it's just a closer look or
+23:11 
+
+23:11 the or I just unroll the our formula
+23:13 
+
+23:13 right I just unroll the above formula
+23:16 
+
+23:16 so that's what I'm doing I hope that is
+23:19 
+
+23:19 fine but now let's just Analyze This see
+23:21 
+
+23:21 I'm giving alphabetes to this but
+23:23 
+
+23:23 suppose the alpha 1 minus Alpha is also
+23:25 
+
+23:25 if Alpha is less than one then one minus
+23:27 
+
+23:27 Alpha is also less than one right so if
+23:29 
+
+23:29 I am multiplying let's suppose if I'm
+23:30 
+
+23:30 doing 0.5 into 0.5 or maybe 0.23 into
+23:33 
+
+23:33 0.7 something like this right into 0.7
+23:36 
+
+23:36 then it will be just uh 0.21 basically
+23:39 
+
+23:39 it is it is in fact decreasing right in
+23:41 
+
+23:41 if if you power something Alpha power
+23:44 
+
+23:44 five which is less than one then the
+23:46 
+
+23:46 whole quantity will even decrease not
+23:48 
+
+23:48 increase see Alpha uh in general 5 power
+23:53 
+
+23:53 4 and 5 who is greater 5 power 4 is
+23:55 
+
+23:55 greater obviously but if I do just 0.5
+23:58 
+
+23:58 this okay 0.5 power 4 and 0.5 then 0.5
+24:01 
+
+24:01 is greater because if I if I take the
+24:03 
+
+24:03 power of something which is lesser than
+24:05 
+
+24:05 1 then things get reduced so basically
+24:07 
+
+24:07 what I am saying here essentially this
+24:09 
+
+24:09 is basically one smaller quantity this
+24:11 
+
+24:11 is even smaller these are even smaller
+24:14 
+
+24:14 so I am saying that I am giving more
+24:17 
+
+24:17 weightage to TN and then I am giving
+24:19 
+
+24:19 smaller weightage to the Past TN that
+24:21 
+
+24:21 was the process that was the real time
+24:24 
+
+24:24 for process n minus 1 and similarly I
+24:26 
+
+24:26 give lesser lesser and lesser and lesser
+24:28 
+
+24:28 weight is to the older processes and
+24:30 
+
+24:30 that's what makes sense also right so
+24:33 
+
+24:33 that's how I'm saying that I am giving
+24:34 
+
+24:34 most weightage to my recent process
+24:36 
+
+24:36 lesser weight is to uh to the to the
+24:39 
+
+24:39 process that that has come earlier and
+24:41 
+
+24:41 similarly and so on right
+24:44 
+
+24:44 okay so I hope that is fine to everyone
+24:48 
+
+24:48 now that is how we are basically
+24:50 
+
+24:50 predicting the uh the prediction time
+24:53 
+
+24:53 for the next process and that that makes
+24:55 
+
+24:55 sense also right so anyway that's what
+24:58 
+
+24:58 we do in uh in case of
+25:00 
+
+25:00 um like in case of uh sgf
+25:04 
+
+25:04 okay now probably we can do one uh one
+25:06 
+
+25:06 simple question on on top of this so
+25:09 
+
+25:09 that it is it is 100 clear to everyone
+25:11 
+
+25:11 so let's do this question
+25:16 
+
+25:16 so what they are saying they are saying
+25:18 
+
+25:18 we initially had jobs with the actual
+25:20 
+
+25:20 run eight seven four sixteen so they are
+25:23 
+
+25:23 saying that this is the real time okay
+25:25 
+
+25:25 the actual run times are this now
+25:26 
+
+25:26 assuming no new jobs are entered in the
+25:28 
+
+25:28 cube we have scheduled in the increasing
+25:29 
+
+25:29 order of their times namely 4 7 8 and
+25:32 
+
+25:32 16. since that's the sgf mean sortage of
+25:35 
+
+25:35 us so uh this is the this is the actual
+25:37 
+
+25:37 times and I actually let's suppose uh
+25:40 
+
+25:40 less about this is what we already know
+25:42 
+
+25:42 and I'm running this four four first
+25:44 
+
+25:44 then seven then eight then sixteen right
+25:46 
+
+25:46 calculate the exponential averaging with
+25:49 
+
+25:49 T1 equal to uh 10 and Alpha equal to 0.5
+25:51 
+
+25:51 so with the previous runs is this so
+25:54 
+
+25:54 what they are saying the initial guess
+25:56 
+
+25:56 okay so they are saying that initial
+25:58 
+
+25:58 guess is
+25:60 
+
+25:60 is 10.
+26:04 
+
+26:04 guess
+26:05 
+
+26:05 was
+26:06 
+
+26:06 10 but the actual run okay what are the
+26:09 
+
+26:09 actual run they are saying
+26:11 
+
+26:11 so there's an initial guess was 10 but
+26:13 
+
+26:13 the actual run was
+26:15 
+
+26:15 Just 4 right so actual run was 4 because
+26:18 
+
+26:18 4 7 8 8 and 16 this this is my actual
+26:21 
+
+26:21 run so these are the they are saying
+26:23 
+
+26:23 these are the four uh four processes
+26:24 
+
+26:24 that that have uh arrived and then let's
+26:28 
+
+26:28 suppose I'm I'm executing this first and
+26:29 
+
+26:29 then um then then this seven then this 8
+26:32 
+
+26:32 then 16. so actually the four uh like
+26:35 
+
+26:35 actual in actual
+26:38 
+
+26:38 that children was four so what is T2 T2
+26:42 
+
+26:42 says that I will give some weightage to
+26:44 
+
+26:44 the actual
+26:45 
+
+26:45 right and some way it is to the initial
+26:47 
+
+26:47 so they are saying that we are given 0.5
+26:51 
+
+26:51 equal weightage which means they are
+26:52 
+
+26:52 saying that we are giving equal
+26:53 
+
+26:53 weightage
+26:55 
+
+26:55 so what is this value 2 plus 5 which is
+26:58 
+
+26:58 7 so I am saying that my next guess is 7
+27:01 
+
+27:01 right so uh now T3 will be I am giving
+27:05 
+
+27:05 some weightage to this what I just
+27:07 
+
+27:07 predicted or maybe if you want I can
+27:10 
+
+27:10 call it s
+27:12 
+
+27:12 okay so this is S2 and S3 S means that
+27:15 
+
+27:15 uh what I just predicted and I'm giving
+27:17 
+
+27:17 some weightage to this and what was the
+27:19 
+
+27:19 actual one actual window is also 7 right
+27:22 
+
+27:22 actual one is also seven so I will say I
+27:24 
+
+27:24 am giving
+27:25 
+
+27:25 some weight is to actual somewhere it is
+27:27 
+
+27:27 to this this is also save it now can you
+27:29 
+
+27:29 calculate the S4
+27:33 
+
+27:33 S4 will be
+27:36 
+
+27:36 I am giving some weightage to this which
+27:38 
+
+27:38 is uh to the what I just predicted plus
+27:40 
+
+27:40 some weight is to the actual what is the
+27:42 
+
+27:42 actual actual is I think eight so
+27:45 
+
+27:45 actually eight so if you calculate it
+27:47 
+
+27:47 then I think it will be 7.5 right and
+27:50 
+
+27:50 then uh then I think uh they are saying
+27:54 
+
+27:54 that okay uh then the next process is
+27:56 
+
+27:56 16. so you you can I think do this uh
+27:59 
+
+27:59 right so what they're they're asking
+28:03 
+
+28:03 calculate the exponential average
+28:05 
+
+28:05 and the algorithm to the previous runs
+28:11 
+
+28:11 calculate the exponential averaging with
+28:13 
+
+28:13 T1
+28:17 
+
+28:17 okay I think uh the question uh in this
+28:20 
+
+28:20 question they would they just want to
+28:21 
+
+28:21 ask this uh this S4 I I forgot to type
+28:24 
+
+28:24 the complete question basically they
+28:26 
+
+28:26 want to ask this calculate
+28:28 
+
+28:28 S4 okay so S4 will be 7.5 basically C is
+28:32 
+
+28:32 the answer
+28:33 
+
+28:33 I mean that's very easy numerical
+28:35 
+
+28:35 question or what you what you just
+28:37 
+
+28:37 predicted right
+28:39 
+
+28:39 what you uh what is actual
+28:42 
+
+28:42 actual and what is you your prediction
+28:48 
+
+28:48 based on this you will calculate the
+28:50 
+
+28:50 next protection that's all
+28:52 
+
+28:52 okay
+28:53 
+
+28:53 so now let's move further
+28:59 
+
+28:59 okay so next type of scheduling is
+29:01 
+
+29:01 privately what is the priority should
+29:02 
+
+29:02 dealing it is basically some scheduling
+29:05 
+
+29:05 in which we are giving the priority
+29:06 
+
+29:06 priority could be the internal priority
+29:09 
+
+29:09 could be external which means that in
+29:11 
+
+29:11 the sjf I am giving a priority to the
+29:13 
+
+29:13 next CPU I mean uh smaller smaller job
+29:16 
+
+29:16 first right so it is it is somehow
+29:17 
+
+29:17 priority
+29:19 
+
+29:19 and now uh in the fcfs also we are
+29:22 
+
+29:22 giving the priority who is coming first
+29:23 
+
+29:23 right equal priority process scheduled
+29:25 
+
+29:25 in the fcfs order so basically in fcfs
+29:28 
+
+29:28 also you can say I am giving a priority
+29:30 
+
+29:30 to who is coming coming first or maybe I
+29:31 
+
+29:32 am giving the equal priority to everyone
+29:34 
+
+29:34 so priority could be internal which
+29:36 
+
+29:36 means SDF is giving a priority based on
+29:38 
+
+29:38 the uh sorter's job first maybe it is
+29:40 
+
+29:40 external external means the user might
+29:42 
+
+29:42 decide that okay this is the highest
+29:43 
+
+29:43 priority job or something right so these
+29:46 
+
+29:46 are the priority children can be
+29:47 
+
+29:47 primitive or can be non-preemptive so
+29:49 
+
+29:49 maybe uh it will be more clear with the
+29:51 
+
+29:51 examples So currently I'm just going
+29:53 
+
+29:53 with the quickly in quick introduction
+29:55 
+
+29:55 with the scheduling anthems then we will
+29:57 
+
+29:57 just for just solve few of the examples
+29:59 
+
+29:59 okay
+29:60 
+
+29:60 and now let's just see the third type of
+30:02 
+
+30:02 scheduling which is multi-level feedback
+30:03 
+
+30:03 queue so these are the just a two two
+30:07 
+
+30:07 rules which says that when a job enters
+30:09 
+
+30:09 in the system it is placed to the
+30:10 
+
+30:10 highest priority queue so basically let
+30:13 
+
+30:13 me just tell you that uh what do we have
+30:15 
+
+30:15 in this multi-level feedback queue
+30:18 
+
+30:18 so in the multi-level feedback queue we
+30:20 
+
+30:20 have multiple multiple queues and then
+30:23 
+
+30:23 each queue is having some priority so I
+30:25 
+
+30:25 will say that this is having the highest
+30:27 
+
+30:27 priority let's suppose this queue is
+30:29 
+
+30:29 having the highest priority
+30:31 
+
+30:31 and then whenever any job is coming I
+30:34 
+
+30:34 will put that job here in this queue
+30:35 
+
+30:35 only I will run those jobs for maybe
+30:37 
+
+30:37 Quantum based on based on the schedule
+30:39 
+
+30:39 item it is having based on the schedule
+30:40 
+
+30:41 it is having and then I will keep on
+30:42 
+
+30:42 Shifting the jobs right so highest
+30:45 
+
+30:45 priority was the job uses allotted time
+30:47 
+
+30:47 in the given uh given level let's
+30:49 
+
+30:49 suppose it is it is having some eight
+30:51 
+
+30:51 times something like this regardless of
+30:52 
+
+30:52 how many times it has given the CPU its
+30:55 
+
+30:55 priority is decreasing which means it is
+30:56 
+
+30:56 the highest priority it is the lowest
+30:58 
+
+30:58 priority queue okay so it is the highest
+31:00 
+
+31:00 practical it is the lowest priority
+31:02 
+
+31:02 queue I will put all the jobs here and
+31:04 
+
+31:04 then I will keep on shifting to uh to
+31:06 
+
+31:06 the lower queues so let's just see one
+31:07 
+
+31:07 example maybe after it it will be more
+31:09 
+
+31:09 clear so let's suppose Q node this is Q
+31:11 
+
+31:11 node this is Q2 Q naught is having uh
+31:15 
+
+31:15 our round problems scheduling with eight
+31:17 
+
+31:17 millisecond q1 is having round nodes
+31:19 
+
+31:19 Robin scheduling with 16 millisecond Q2
+31:22 
+
+31:22 is also having uh some fcfs scheduling
+31:24 
+
+31:24 right
+31:25 
+
+31:25 now what we do when a new job enters q q
+31:29 
+
+31:29 node which is service
+31:31 
+
+31:31 a new job enters q q naught which is
+31:34 
+
+31:34 serve fcfs
+31:36 
+
+31:36 which means that when whenever a new job
+31:39 
+
+31:39 is entering so I will enter that to uh Q
+31:41 
+
+31:41 node and then I will say that whichever
+31:43 
+
+31:43 is coming first then I will give the
+31:45 
+
+31:45 equal priority to them which means in
+31:47 
+
+31:47 the first come first Services maybe let
+31:49 
+
+31:49 me take the example after that it will
+31:50 
+
+31:50 be uh it will be it will be clear right
+31:53 
+
+31:53 so let's suppose that everyone is coming
+31:55 
+
+31:55 at the same time and then uh then these
+31:58 
+
+31:58 are the processes that I am having
+32:00 
+
+32:00 now uh this is multi-level feedback
+32:03 
+
+32:03 queue which means I will put all the
+32:05 
+
+32:05 processes in just one queue right
+32:07 
+
+32:07 initially all the processes are in this
+32:09 
+
+32:09 this top queue and there is also one
+32:12 
+
+32:12 more scheduling that is multi-label
+32:14 
+
+32:14 scheduling sorry multi-level Q
+32:16 
+
+32:16 scheduling in which this feedback word
+32:18 
+
+32:18 is not there and there you also need to
+32:21 
+
+32:21 specify that in which queue you want to
+32:23 
+
+32:23 have this particular process okay so
+32:26 
+
+32:26 basically there are two type of
+32:27 
+
+32:27 scheduling one is multi-level feedback
+32:29 
+
+32:29 queue another one is multi-level
+32:31 
+
+32:31 multi-level queue so let's just first
+32:33 
+
+32:33 understand what is this multi-level
+32:34 
+
+32:34 feedback queue and then we'll then I
+32:35 
+
+32:35 will quickly go to the multi-level queue
+32:37 
+
+32:37 also so suppose these are the processes
+32:39 
+
+32:39 these are the arrival time these are the
+32:40 
+
+32:40 first time
+32:44 
+
+32:44 which means this is the highest priority
+32:46 
+
+32:46 this is the this is the second one this
+32:47 
+
+32:47 is the lowest battery right and they
+32:50 
+
+32:50 have also given the time counter for uh
+32:52 
+
+32:52 for q1 Q2 and then let's suppose F3 fq3
+32:54 
+
+32:54 is using fcfs then they are saying find
+32:56 
+
+32:56 the average turnaround time and the
+32:58 
+
+32:58 waiting time
+32:59 
+
+32:59 okay is the question let me know
+33:05 
+
+33:05 if question is killer then we can move
+33:07 
+
+33:07 further right
+33:10 
+
+33:10 let me know if there is any issue with
+33:11 
+
+33:11 the quotient itself
+33:14 
+
+33:14 okay so let's just move further if the
+33:17 
+
+33:17 question is clear so now what they want
+33:19 
+
+33:19 to ask they want to uh they want us to
+33:21 
+
+33:21 calculate few of the quantities right so
+33:24 
+
+33:24 let's just calculate few of the
+33:25 
+
+33:25 countries that we have here
+33:30 
+
+33:30 okay
+33:32 
+
+33:32 so uh let's just calculate few of the
+33:34 
+
+33:34 quantities now
+33:36 
+
+33:36 uh initially what I am saying that there
+33:38 
+
+33:38 are three three queues which are Q 1 Q
+33:40 
+
+33:40 to Q3 and the prime contact is also
+33:42 
+
+33:42 given so this is the multi-level
+33:44 
+
+33:44 feedback queue scheduler right so
+33:46 
+
+33:46 initially since these are these all are
+33:48 
+
+33:48 all are coming at the same time so I
+33:49 
+
+33:49 will put all of them in the in this
+33:51 
+
+33:51 queue only which is uh the first queue P
+33:54 
+
+33:54 naught P1 P2 P3 which are having
+33:56 
+
+33:56 different different uh different
+33:58 
+
+33:58 different bus time but that is fine
+33:59 
+
+33:59 right so these these processes are
+34:02 
+
+34:02 having different different bus time so I
+34:03 
+
+34:03 will put all of these processes
+34:05 
+
+34:05 initially in the uh in in the first
+34:09 
+
+34:09 queue only right
+34:10 
+
+34:11 okay
+34:12 
+
+34:12 I hope that is fine now what will I do I
+34:16 
+
+34:16 will run this P naught for certain
+34:18 
+
+34:18 amount of time and what is the time it
+34:20 
+
+34:20 will depend on the quanta of this
+34:22 
+
+34:22 particular queue and what is the time
+34:24 
+
+34:24 counter this is 17 this is 17 quantity
+34:27 
+
+34:27 17 this is 25 this is fcfs
+34:30 
+
+34:30 right I will run P naught 417 then I
+34:33 
+
+34:33 will move P naught here I will I will
+34:35 
+
+34:35 run P1 for 17 then I will move P1 here I
+34:37 
+
+34:37 will run P2 for 17 then I will move P2
+34:40 
+
+34:40 here I will run P3 for 17 then I will
+34:42 
+
+34:42 move P3 here
+34:43 
+
+34:43 so this is my idea right let's just do
+34:46 
+
+34:46 it so let me run P naught P1 P2 P3 for
+34:49 
+
+34:49 1717 which means this is from 0 to 17
+34:52 
+
+34:53 then 34 then 51 and then this is 68. so
+34:58 
+
+34:58 basically after 68 unit of amount of
+35:01 
+
+35:01 time I have run all of the process 1770
+35:04 
+
+35:04 right and now uh if you just make a
+35:07 
+
+35:07 quick glance then this is the bus time
+35:10 
+
+35:10 that you are having here
+35:13 
+
+35:13 right now tell me if you have run uh
+35:16 
+
+35:17 this 417 what will the remaining watch
+35:18 
+
+35:18 time remaining bus time let me write
+35:20 
+
+35:20 here 53 minus 17 which is coming out to
+35:23 
+
+35:23 be 36 this is the remaining first time
+35:25 
+
+35:25 will be 0. the remaining bus time here
+35:27 
+
+35:27 will be 68 minus 17 because I have run
+35:29 
+
+35:29 everyone 17. so that's why it is 51 and
+35:32 
+
+35:32 the remaining was time here will be 24
+35:34 
+
+35:34 minus 17 which is 7 only right
+35:37 
+
+35:37 okay so these are the remaining question
+35:39 
+
+35:39 so I I think I have written the
+35:40 
+
+35:41 remaining question here also can you see
+35:43 
+
+35:43 the remain first time uh on the screen
+35:46 
+
+35:46 so this RIT means remaining time right
+35:49 
+
+35:49 okay
+35:50 
+
+35:50 now what I what I will do can anyone
+35:52 
+
+35:52 tell me what I will do what is the state
+35:54 
+
+35:54 of the queues
+35:55 
+
+35:55 when in which queue I am I am correct
+35:58 
+
+35:58 these are the three queues I have q 0 Q
+35:60 
+
+35:60 1 and K2
+36:01 
+
+36:01 now in which queue all of these
+36:03 
+
+36:03 processes are these all of these
+36:05 
+
+36:05 processes are in Q one right yes all of
+36:08 
+
+36:08 these processors see here are in q1 but
+36:10 
+
+36:10 I do not have the process this this
+36:12 
+
+36:12 process because this process got
+36:14 
+
+36:14 completed so I do not have this P2
+36:15 
+
+36:15 otherwise all of these processes sorry
+36:18 
+
+36:18 uh this P2 is not there
+36:20 
+
+36:20 here I do have P3 uh this is a typo I do
+36:24 
+
+36:24 have P3 and P4 p
+36:26 
+
+36:26 0
+36:28 
+
+36:28 sorry this is starting from uh okay
+36:31 
+
+36:31 the numbering is like this this is
+36:33 
+
+36:33 starting from P1 so anyway this P1 P3
+36:36 
+
+36:36 and P4 I am right
+36:38 
+
+36:38 or maybe let me start this from 0.
+36:41 
+
+36:41 let me say these are starting from zero
+36:43 
+
+36:43 in just a second
+36:45 
+
+36:45 yeah so let me say these are starting
+36:47 
+
+36:47 from 0 only so 0 1 2 3 4 so that I am
+36:51 
+
+36:51 consistent
+36:53 
+
+36:53 right so I do not have P1 here I I have
+36:56 
+
+36:56 p 0 p 2 and P3 is this killer everyone
+36:59 
+
+36:59 now what is the time counter for this I
+37:01 
+
+37:01 think that time counter for this is 25
+37:02 
+
+37:02 right so whatever will I do I will run P
+37:05 
+
+37:05 naught P2 and P3 for 25 25 25 isn't it
+37:09 
+
+37:09 so let's just run this for 25 so I was I
+37:12 
+
+37:12 think at 68 then I will be running for
+37:14 
+
+37:14 25 okay this is this is 25 this is 25
+37:16 
+
+37:17 this is okay the remaining time here is
+37:18 
+
+37:18 I think 7 only so I will run for this
+37:20 
+
+37:20 for 7 only right so I'm running this 4 7
+37:23 
+
+37:23 this is for 25. let me know that is fine
+37:25 
+
+37:25 to everyone
+37:27 
+
+37:27 right so what it will be this is 68 plus
+37:30 
+
+37:30 25 what is 68 plus 25
+37:34 
+
+37:34 and this is 3 and this is 9 this will be
+37:36 
+
+37:36 93 93 plus 25 will be 8
+37:40 
+
+37:40 this is 118 and 118 plus 7 this will be
+37:44 
+
+37:44 one two five something like this right
+37:45 
+
+37:45 anyway and then you can calculate the
+37:48 
+
+37:48 remaining watch time also so basically I
+37:50 
+
+37:50 I have run these processes for few few
+37:53 
+
+37:53 ah few steps and then you can calculate
+37:56 
+
+37:56 the remaining question
+37:58 
+
+37:58 now can you can anyone tell me in which
+38:00 
+
+38:00 queue I am so I have run Cube for Q
+38:03 
+
+38:03 naught for q1 and Q or Q2 this was some
+38:05 
+
+38:05 time counter right and then I run for
+38:07 
+
+38:07 this also now I will be now all of the
+38:09 
+
+38:09 processes will be in this Q2
+38:11 
+
+38:11 right
+38:13 
+
+38:13 okay so I think uh the all the processes
+38:16 
+
+38:16 which are remaining is only this this
+38:18 
+
+38:18 one right so if I run everyone for 25
+38:20 
+
+38:20 then I think these are the four
+38:22 
+
+38:22 processors this is already finished this
+38:24 
+
+38:24 will be finished and the remaining was
+38:25 
+
+38:25 time if I if I'm running everyone for 25
+38:27 
+
+38:27 can you calculate the remaining bus time
+38:29 
+
+38:29 now
+38:32 
+
+38:32 okay the remaining watch time will be
+38:34 
+
+38:34 minus 25 will be 1 1 it is 11 minus 25
+38:38 
+
+38:38 it will be 0 right so it will be 6 4 2
+38:42 
+
+38:42 26 11 and 26 right so these are the
+38:45 
+
+38:45 remaining bus times that I have 11 and
+38:48 
+
+38:48 26 for these two processes let me know
+38:50 
+
+38:50 if that is fine to everyone
+38:56 
+
+38:56 okay if this is fine we can move further
+38:59 
+
+38:59 right so these are the remaining bus
+39:00 
+
+39:00 times now what you need to do you need
+39:02 
+
+39:02 to just calculate for fcfs so you need
+39:05 
+
+39:05 to basically fcfs means that this which
+39:08 
+
+39:08 got completed first I think this P
+39:11 
+
+39:11 naught must be moving first right so
+39:13 
+
+39:13 because it got completed first so in in
+39:15 
+
+39:15 Q2 you are having something like this P
+39:16 
+
+39:16 naught and then this is P2 right this is
+39:18 
+
+39:18 the Q2 okay this is Q2 so you will be
+39:21 
+
+39:21 running P naught first and then P2 in in
+39:23 
+
+39:23 Q2 so let's just run this P naught first
+39:25 
+
+39:25 and then this Q2 so I think P naught and
+39:28 
+
+39:29 P2 I have ah in the Q one this is the
+39:31 
+
+39:31 current state at t equal to one to five
+39:32 
+
+39:32 right so at t equal to one to five this
+39:34 
+
+39:34 is the current state
+39:35 
+
+39:35 now let's just run this so if I run this
+39:38 
+
+39:38 then I will be getting this right
+39:41 
+
+39:41 P naught and P2 so maybe after it the
+39:44 
+
+39:44 everyone will be having the remaining
+39:45 
+
+39:45 remaining time is zero
+39:48 
+
+39:48 is it fine to everyone so this is called
+39:51 
+
+39:51 gain chart right Gan chart means that uh
+39:54 
+
+39:54 you are you are just showing the
+39:55 
+
+39:55 possible execution for every uh process
+40:00 
+
+40:00 or some people call it net chart only
+40:02 
+
+40:02 net Okay g is silent oh sorry
+40:05 
+
+40:05 yeah net uh I don't know like uh what is
+40:09 
+
+40:09 the correct pronunciation but let's just
+40:11 
+
+40:11 call it a gentle net chart
+40:15 
+
+40:15 okay this is net chart for multi-level Q
+40:18 
+
+40:18 feedback queue see complete okay
+40:20 
+
+40:20 complete net chat is this
+40:23 
+
+40:23 sorry for that uh contrast in the image
+40:26 
+
+40:26 but I hope that is fine to everyone
+40:28 
+
+40:28 let me know if you have understood this
+40:30 
+
+40:30 how to how to proceed with the uh with
+40:33 
+
+40:33 the multi-level feedback queue
+40:35 
+
+40:35 or or there is any doubt in this
+40:39 
+
+40:39 okay so maybe you have understood this
+40:41 
+
+40:41 right now let's move further
+40:44 
+
+40:44 so let's just I mean now I think you can
+40:46 
+
+40:46 calculate the calculate these numbers
+40:48 
+
+40:48 which is the completion time turnaround
+40:50 
+
+40:50 time and waiting time right
+40:52 
+
+40:52 so this was the net chart
+41:03 
+
+41:03 now probably using this you can
+41:05 
+
+41:05 calculate these numbers
+41:11 
+
+41:11 okay maybe you can also fill these
+41:13 
+
+41:13 things uh should I fill it it was I
+41:17 
+
+41:17 think
+41:19 
+
+41:19 okay this is 68 93
+41:22 
+
+41:23 118125
+41:27 
+
+41:27 68 93
+41:30 
+
+41:30 118 125 and then this zero was running
+41:34 
+
+41:34 for how much time
+41:35 
+
+41:35 I think this was for fcfs only
+41:38 
+
+41:38 and for fcfs I have run it for 11 I
+41:42 
+
+41:42 think right and 26.
+41:45 
+
+41:45 11 and 26.
+41:48 
+
+41:48 so 11 means 136 and then 26 means
+41:53 
+
+41:53 I think I do have it okay
+41:56 
+
+41:56 uh
+41:57 
+
+41:57 2 6 1 162 right
+42:01 
+
+42:01 now let's just calculate few of the
+42:03 
+
+42:03 times suppose I want to calculate uh
+42:05 
+
+42:05 this is this is given to us this is
+42:06 
+
+42:06 given to us suppose I want to calculate
+42:07 
+
+42:08 the uh for p naught I want to calculate
+42:09 
+
+42:09 the completion time so P naught got
+42:11 
+
+42:11 completed here and completion time how
+42:14 
+
+42:14 the completion time is defined
+42:16 
+
+42:16 what are the uh what is the difference
+42:18 
+
+42:18 between completion time and turnaround
+42:19 
+
+42:19 time
+42:22 
+
+42:22 so turnaround time generally we say can
+42:24 
+
+42:24 anyone tell me the difference between
+42:25 
+
+42:25 Turner runtime and the completion time
+42:28 
+
+42:28 see this is given here the turnaround
+42:31 
+
+42:31 time we say from the arrival right from
+42:33 
+
+42:33 the arrival only we we say we measure
+42:36 
+
+42:36 the time around time and the completion
+42:38 
+
+42:38 time we say that from the starting time
+42:41 
+
+42:41 so
+42:44 
+
+42:44 yeah so I think
+42:48 
+
+42:48 maybe you can calculate these numbers
+42:49 
+
+42:50 easily right once you have these these
+42:51 
+
+42:51 numbers in place so I think we can move
+42:53 
+
+42:53 further let me know if there is any
+42:55 
+
+42:55 doubt in this
+43:02 
+
+43:02 okay
+43:04 
+
+43:04 now moving further
+43:07 
+
+43:07 let's let's just answer this question
+43:08 
+
+43:08 now okay uh before that let me just tell
+43:10 
+
+43:10 you what is multi-label uh without
+43:12 
+
+43:12 feedback okay multi-label queue
+43:18 
+
+43:18 here here this is this is little
+43:20 
+
+43:20 interesting here
+43:23 
+
+43:23 we do not
+43:26 
+
+43:26 shift
+43:28 
+
+43:28 processes between the queues
+43:34 
+
+43:35 okay
+43:36 
+
+43:36 so every queue every queue have have its
+43:39 
+
+43:39 priority
+43:48 
+
+43:48 and at the time of arrival
+43:53 
+
+43:53 time of submission
+44:00 
+
+44:00 of the process we decide Cube
+44:08 
+
+44:08 so let's suppose the these are the
+44:10 
+
+44:10 different cues I have let's suppose this
+44:11 
+
+44:11 is Q naught this is q1 and and this is
+44:14 
+
+44:14 Q2 okay suppose these are the different
+44:15 
+
+44:15 different cues I have currently
+44:17 
+
+44:17 now what we do in this uh in this
+44:21 
+
+44:21 particular method that uh at the time of
+44:23 
+
+44:23 arrival only we say that okay the queues
+44:25 
+
+44:25 are fixed which means let's suppose it
+44:26 
+
+44:26 is Q2 now if some process is coming I
+44:28 
+
+44:28 will say let's suppose it is a top
+44:29 
+
+44:29 priority this is the lowest priority if
+44:31 
+
+44:31 some process is coming at the time time
+44:33 
+
+44:33 we are submitting it we will say whether
+44:35 
+
+44:35 it is going here or going here or going
+44:37 
+
+44:37 here okay so at that time of arrival
+44:39 
+
+44:39 only so let's suppose I am saying that p
+44:41 
+
+44:41 0 is going here maybe let's suppose I am
+44:43 
+
+44:43 saying P1 is going here let's suppose I
+44:44 
+
+44:44 am saying P1 is going uh P2 is going
+44:46 
+
+44:46 here let's suppose I'm saying P3 is
+44:47 
+
+44:47 going here something like this right and
+44:48 
+
+44:48 now let's suppose P4 is coming I'm
+44:50 
+
+44:50 saying P4 is going here okay at the time
+44:52 
+
+44:52 of submission only I will decide the
+44:53 
+
+44:53 queue and there is no relation between
+44:55 
+
+44:55 uh between the queue I mean I will not
+44:57 
+
+44:57 be shifting some process to another
+44:58 
+
+44:58 queue now I will be finishing all the
+45:01 
+
+45:01 processes from this queue first okay I
+45:04 
+
+45:04 will be finishing all the processes in
+45:05 
+
+45:05 this queue and then I will be finishing
+45:07 
+
+45:07 all the process in this queue that how
+45:08 
+
+45:08 that's how it works
+45:10 
+
+45:10 let me know if that is clear
+45:12 
+
+45:12 theoretically like what we do in
+45:14 
+
+45:14 multi-level queue
+45:16 
+
+45:16 okay TS karthiken is a skeleton
+45:22 
+
+45:22 so I hope that is clear right Gyan Chand
+45:26 
+
+45:26 great so if it is clear let's just move
+45:29 
+
+45:29 further
+45:30 
+
+45:30 that's what we do in multi-level queue
+45:32 
+
+45:32 right so have you have you understood
+45:34 
+
+45:34 the difference between multi-level key
+45:35 
+
+45:35 and multi-level feedback queue in
+45:36 
+
+45:36 multi-level queue we decide the we
+45:38 
+
+45:38 decide the queue and then we do not do
+45:40 
+
+45:40 not do this right we we do not shift it
+45:42 
+
+45:42 we will be running all the processes in
+45:44 
+
+45:44 this queue and then we will come here we
+45:46 
+
+45:46 will be running all the process in this
+45:47 
+
+45:47 queue and then we will be running all
+45:48 
+
+45:48 the process in this group right
+45:51 
+
+45:51 cool
+45:53 
+
+45:53 now let's just do this question this
+45:55 
+
+45:55 question I have taken from nus
+45:57 
+
+45:57 University okay so which is one of the
+45:60 
+
+45:60 top university let's just see what they
+46:01 
+
+46:01 are saying
+46:04 
+
+46:04 so can you tell me which one uh what is
+46:07 
+
+46:07 the correct answer here which one is the
+46:08 
+
+46:08 which one is true which of the following
+46:10 
+
+46:10 statement is false that's what they're
+46:12 
+
+46:12 asking right
+46:13 
+
+46:13 a round robin scheduler we have just
+46:16 
+
+46:16 like a fcfs scheduler for infinitely a
+46:18 
+
+46:18 large Quantum yeah that is true right if
+46:21 
+
+46:21 if your Quantum is very large then it
+46:23 
+
+46:23 means that you are running every process
+46:25 
+
+46:25 just like fcfs multi-level feedback Cube
+46:28 
+
+46:28 mlfq schedule or BFS just like a round
+46:30 
+
+46:30 robin scheduler if there is only one
+46:32 
+
+46:32 priority level okay if there is only one
+46:34 
+
+46:34 priority queue then I think it is just
+46:36 
+
+46:36 like a around Urban scheduler right I
+46:39 
+
+46:39 mean you will be just you you will not
+46:40 
+
+46:40 be shifting from anywhere you will be
+46:42 
+
+46:42 just keeping in this
+46:44 
+
+46:44 yeah that is also true
+46:46 
+
+46:46 shortest remaining time for scheduler
+46:48 
+
+46:48 waves like a shorter job first algorithm
+46:50 
+
+46:50 if setup process are fixed no new
+46:52 
+
+46:52 process is created and the process is
+46:55 
+
+46:55 completely CPU bound so they are saying
+46:57 
+
+46:57 if there is no new process and at the at
+46:59 
+
+46:59 the at the execution time everything is
+47:02 
+
+47:02 fixed which means let's suppose at the
+47:03 
+
+47:03 arrival time there are five processors
+47:04 
+
+47:05 P1 P2 P3 P4 P5
+47:08 
+
+47:08 then shortest remaining time first it's
+47:11 
+
+47:11 just same as shorter's job first
+47:14 
+
+47:14 in shortest job first let's suppose this
+47:15 
+
+47:15 is the least uh least uh execution time
+47:18 
+
+47:18 it is having I will be running P1 and
+47:20 
+
+47:20 then maybe I will be running after P1 I
+47:22 
+
+47:22 will be running P2 P3 something like
+47:23 
+
+47:23 this right and sorters remaining time
+47:25 
+
+47:25 first also you will be running P1 since
+47:27 
+
+47:27 everything is known at the initial so
+47:29 
+
+47:29 you will be running P1 and then since
+47:30 
+
+47:30 you are executing P1 that uh bus time is
+47:34 
+
+47:34 even getting decrease so in the priority
+47:36 
+
+47:36 of P1 is in fact getting increased I
+47:38 
+
+47:38 mean you will not print this P1 right
+47:40 
+
+47:40 because there is no new process that you
+47:42 
+
+47:42 know that is uh that is having shorter
+47:43 
+
+47:43 time than P1 so you will not premium
+47:45 
+
+47:45 this P1 so yes that is also true
+47:48 
+
+47:48 there's a skillet everyone
+47:56 
+
+47:56 right let me know if that is fine
+48:00 
+
+48:00 okay great now let's just move further
+48:03 
+
+48:03 what about option D option D is saying
+48:05 
+
+48:05 multi-level feedback queue scheduler
+48:07 
+
+48:07 behave just like a round robin scheduler
+48:09 
+
+48:09 if the set of process are fixed
+48:14 
+
+48:14 uh no that's not true right if no new
+48:16 
+
+48:16 process is created the process is
+48:18 
+
+48:18 completely cp1 is this is this true I
+48:20 
+
+48:20 don't think so right if multi-level
+48:22 
+
+48:22 feedback scheduler even if I know all
+48:24 
+
+48:24 the processes you will go here here
+48:25 
+
+48:25 something like this right it's not
+48:27 
+
+48:27 exactly same as round robin
+48:30 
+
+48:30 so that's why this option is false
+48:32 
+
+48:32 so option D is false random English
+48:34 
+
+48:34 fixed time condom and multi-level
+48:36 
+
+48:36 feedback queue increases with the
+48:38 
+
+48:38 probability level right the quantum will
+48:40 
+
+48:40 increases with the priority level
+48:44 
+
+48:44 okay
+48:46 
+
+48:46 now let's solve this question what they
+48:48 
+
+48:48 are asking
+48:49 
+
+48:49 uh this question in this question they
+48:51 
+
+48:51 are saying in the latest lost OS okay
+48:54 
+
+48:54 this is a very funny name like they are
+48:55 
+
+48:55 saying there is one operating system
+48:57 
+
+48:57 they are naming that operation system is
+48:59 
+
+48:59 lost to us there is a multi-level
+49:01 
+
+49:01 feedback queue scheduler unfortunately
+49:03 
+
+49:03 all of its parameter have been lost okay
+49:05 
+
+49:05 I mean you do not know parameters means
+49:07 
+
+49:07 you do not know number of queues you do
+49:09 
+
+49:09 not know the time point of every queue
+49:10 
+
+49:10 something like this right so your job is
+49:12 
+
+49:12 to examine the scheduling Trace
+49:14 
+
+49:14 determine that those critical parameters
+49:17 
+
+49:17 are what are those critical parameters
+49:19 
+
+49:19 here is the timeline that happens when
+49:21 
+
+49:21 two CPU bound A and B run so there are
+49:24 
+
+49:24 only two processes A and B that is
+49:26 
+
+49:26 running
+49:26 
+
+49:26 okay which means a is running for some
+49:28 
+
+49:28 time then B is running then a is running
+49:30 
+
+49:30 for I think a little more time right
+49:32 
+
+49:32 little more time a is running then I
+49:33 
+
+49:33 think B is also running for little more
+49:35 
+
+49:35 time then B is running for little more
+49:36 
+
+49:36 time and then they are saying then again
+49:38 
+
+49:38 a is running for little more time and
+49:39 
+
+49:39 then B is running for little more time
+49:41 
+
+49:41 something like this right and it keeps
+49:43 
+
+49:43 on repeating that's what they are saying
+49:45 
+
+49:45 so they are asking few questions so okay
+49:48 
+
+49:48 now they are saying that figure shows A
+49:50 
+
+49:50 and B run over the time
+49:53 
+
+49:53 right and I mean uh they have just I
+49:55 
+
+49:56 think uh zoomed out that figure so
+49:57 
+
+49:57 earlier what was the what whatever they
+49:59 
+
+49:59 had earlier they have just zoomed it out
+50:07 
+
+50:07 thank you Vikram thank you so much
+50:10 
+
+50:10 okay so Vikram is saying that he is
+50:12 
+
+50:12 liking the questions uh where the Google
+50:14 
+
+50:14 says thank you
+50:16 
+
+50:16 so I hope uh this this picture is clear
+50:18 
+
+50:18 to everyone now they are saying that
+50:19 
+
+50:20 let's just zoom out okay let's just put
+50:21 
+
+50:21 a lens on it okay and let's just zoom
+50:24 
+
+50:24 out it that uh what is this picture so
+50:26 
+
+50:26 they are saying just to help you out
+50:27 
+
+50:27 okay uh to help you further a close-up
+50:30 
+
+50:30 of the first part graph is shown here
+50:32 
+
+50:32 okay so they are saying 0 to 10 this a
+50:34 
+
+50:34 is running and then 10 to 20 this B is
+50:36 
+
+50:36 running then 20 to 40 this a is running
+50:38 
+
+50:38 then 40 to 60 this is this B is running
+50:40 
+
+50:40 like that you are keep on running now
+50:42 
+
+50:42 they are asking few questions how many
+50:44 
+
+50:44 queues do you think that this
+50:45 
+
+50:45 multi-level feedback scheduler has okay
+50:47 
+
+50:47 this is the first question that they are
+50:49 
+
+50:49 asking how many queues do you think this
+50:51 
+
+50:51 multi-level feedback should organize
+50:55 
+
+50:55 tell me
+51:05 
+
+51:05 see it is running and then uh then this
+51:08 
+
+51:08 then this I think
+51:10 
+
+51:10 one two three three is visible to us
+51:13 
+
+51:13 maybe let me go here
+51:15 
+
+51:15 yeah one
+51:17 
+
+51:17 this is running this this
+51:20 
+
+51:20 and then this is running for the uh for
+51:22 
+
+51:22 the same time I think
+51:24 
+
+51:24 and these times are same so how many you
+51:26 
+
+51:26 think
+51:27 
+
+51:27 three or four
+51:41 
+
+51:41 three queues right
+51:42 
+
+51:42 10 millisecond 20 millisecond and 55
+51:45 
+
+51:45 millisecond so one is having C this is
+51:47 
+
+51:47 the 10 10 unit of time so there are
+51:50 
+
+51:50 three queues that you have
+51:53 
+
+51:53 these are the three queues one is having
+51:55 
+
+51:55 10 millisecond then you have a 20
+51:57 
+
+51:57 millisecond then you have 55 millisecond
+51:60 
+
+51:60 I think right or 50 whatever it is right
+52:02 
+
+52:02 yeah 55 milliseconds
+52:09 
+
+52:09 okay
+52:10 
+
+52:10 let's see the next question what they're
+52:12 
+
+52:12 asking they're asking how long is the
+52:15 
+
+52:15 time slide time slice at the topmost
+52:20 
+
+52:20 okay so this we can easily answer time
+52:22 
+
+52:22 slice for the topmost is I think 10 and
+52:25 
+
+52:25 then 10 20 and 55. so time slice we know
+52:27 
+
+52:27 how often do the process get moved back
+52:29 
+
+52:29 to the topmost cube so basically uh I
+52:32 
+
+52:32 mean you what you do like in this case
+52:36 
+
+52:36 you're you're not having fcfs that's not
+52:38 
+
+52:38 necessary to have fcfs always okay so
+52:41 
+
+52:41 the next question is that uh I mean you
+52:43 
+
+52:43 are basically running just like uh just
+52:46 
+
+52:46 like in the in that fashion which means
+52:48 
+
+52:48 in the round robin fashion there is no
+52:50 
+
+52:50 up cfsq here that's perfectly fine I
+52:52 
+
+52:52 mean uh the scheduling need not to be
+52:54 
+
+52:54 fixed right so here there are three
+52:57 
+
+52:57 queues but there is no fcfs but
+52:59 
+
+52:59 interestingly if you see after 500 you
+53:03 
+
+53:03 are saying the repeating what does this
+53:04 
+
+53:04 mean
+53:05 
+
+53:05 what does this mean after 500 we are
+53:07 
+
+53:07 repeating it it is it is also very
+53:09 
+
+53:09 interesting phenomena so basically what
+53:12 
+
+53:12 we do how how does does this multi-level
+53:14 
+
+53:14 feedback queue works it is having
+53:15 
+
+53:15 certain cues right maybe this is a q1
+53:19 
+
+53:19 and this is Q2 this is Q3 okay this is
+53:22 
+
+53:22 let's suppose Q naught q1 Q2 then what
+53:25 
+
+53:25 we do we shift here as you know and then
+53:28 
+
+53:28 we shift here as you know but let's
+53:30 
+
+53:30 suppose that uh these queues are not
+53:32 
+
+53:32 having fcfs anywhere which means this is
+53:34 
+
+53:34 not fcfs this is also round robin this
+53:36 
+
+53:36 is also round robbing this is also round
+53:38 
+
+53:38 robin okay these three are round robin
+53:40 
+
+53:40 only com suppose suppose this is the
+53:42 
+
+53:42 this is the current case now what we do
+53:45 
+
+53:45 uh we after some content we we shift
+53:48 
+
+53:48 here and after some kind of we shift to
+53:49 
+
+53:49 Q2 but but in Q2 we remain we remain to
+53:53 
+
+53:53 Q2
+53:58 
+
+53:58 for some time
+54:02 
+
+54:02 then
+54:04 
+
+54:04 we go to Q node so basically we will
+54:07 
+
+54:07 repeating basically we will say okay I
+54:09 
+
+54:09 will run only once here only once I will
+54:13 
+
+54:13 run only once here
+54:15 
+
+54:15 okay only once
+54:17 
+
+54:17 but I will run all the jobs not just
+54:20 
+
+54:20 once I will run few few times here okay
+54:22 
+
+54:22 I will run few times here and then after
+54:24 
+
+54:24 that I will move to the Q node so that's
+54:26 
+
+54:26 what it is happening see I am running
+54:27 
+
+54:27 this in the one then I I went to two
+54:30 
+
+54:30 then I went to three but and three I am
+54:32 
+
+54:32 here I'm in three I'm in three I'm in
+54:33 
+
+54:33 three I'm in three only right and then
+54:35 
+
+54:35 after certain certain time after certain
+54:38 
+
+54:38 time that is also one of the parameter
+54:39 
+
+54:39 for the multi-level field vacuum after a
+54:41 
+
+54:41 certain time I am moving to the q1 okay
+54:43 
+
+54:43 so the working delay to everyone this is
+54:45 
+
+54:45 the general working it is you're not
+54:46 
+
+54:47 specific to this particular question
+54:48 
+
+54:48 only this is a general working of the
+54:50 
+
+54:50 multi-level feedback queue
+54:54 
+
+54:54 okay uh great so now let's just continue
+54:59 
+
+54:59 now what they are asking is that how how
+55:02 
+
+55:02 often do the process get moved back to
+55:04 
+
+55:04 the topmost cube
+55:06 
+
+55:06 okay so this is the question
+55:09 
+
+55:09 what what does this mean so they are
+55:11 
+
+55:11 they are asking that after how much time
+55:14 
+
+55:14 how often means after how much time you
+55:16 
+
+55:16 are moving to the topmost process
+55:24 
+
+55:24 see
+55:26 
+
+55:26 I think uh after this 500 right after
+55:30 
+
+55:30 this 500 millisecond you are moving to
+55:32 
+
+55:32 the top most so you will say after the
+55:34 
+
+55:34 500 millisecond right so how often you
+55:37 
+
+55:37 will say after
+55:40 
+
+55:40 500 millisecond VR
+55:44 
+
+55:44 moving to
+55:47 
+
+55:47 topmost
+55:49 
+
+55:49 okay
+55:51 
+
+55:51 now let's just see uh e why does the
+55:54 
+
+55:54 scheduling policy multi-level feedback
+55:56 
+
+55:56 you move process to the higher parity
+55:57 
+
+55:57 levels that is topmost cue sometimes why
+55:60 
+
+55:60 why you are moving to the topmost key
+56:01 
+
+56:01 yeah that is very very nice question
+56:05 
+
+56:05 can anyone tell me
+56:17 
+
+56:17 so suppose uh suppose uh like I mean at
+56:21 
+
+56:21 last one is fcfs okay suppose last is
+56:24 
+
+56:24 fcfs
+56:29 
+
+56:29 fcfs
+56:31 
+
+56:31 then if we do not move
+56:41 
+
+56:41 then we might suffer from starvation
+56:44 
+
+56:44 right
+56:53 
+
+56:53 so if last one is fcfs then there is a
+56:55 
+
+56:55 problem of starvation so that's why it
+56:57 
+
+56:57 is better in general it is better to
+56:59 
+
+56:59 move the processes in a in the after
+57:02 
+
+57:02 certain time in in the topmost queue
+57:09 
+
+57:09 for better interactiveness uh
+57:13 
+
+57:13 yeah I'm not 100 sure what do you got
+57:16 
+
+57:16 what do you mean by the interactiveness
+57:18 
+
+57:18 how can we schedule such a process run
+57:21 
+
+57:21 uh Alpha is asking how can we schedule
+57:22 
+
+57:22 such a process run one time in Q node
+57:25 
+
+57:25 and q1 and several time in Q2 now what
+57:28 
+
+57:28 is like what is issue in this you can do
+57:31 
+
+57:31 this right I mean if there are multiple
+57:33 
+
+57:33 multiple queues you just run run your
+57:35 
+
+57:35 processes only only just once here only
+57:38 
+
+57:38 once here and few times here and after
+57:40 
+
+57:40 the few times you just go to the Q note
+57:42 
+
+57:42 again that's how multi-level feedback
+57:44 
+
+57:44 works
+57:46 
+
+57:46 okay so I hope with this example the
+57:49 
+
+57:49 complete and Crystal idea of the
+57:51 
+
+57:51 multi-level feedback queue is done that
+57:53 
+
+57:53 how does even the multi-level feedback
+57:55 
+
+57:55 works let me know if there is any doubt
+58:01 
+
+58:01 okay
+58:05 
+
+58:05 let me know any doubt is there
+58:20 
+
+58:20 okay so uh let me actually just tell you
+58:23 
+
+58:23 what is the total summary of uh
+58:25 
+
+58:25 multi-level feedback queue right so this
+58:28 
+
+58:28 is the total summary of the multi-level
+58:29 
+
+58:29 feedback queue let me just write the
+58:31 
+
+58:31 total summary
+58:34 
+
+58:34 so sorry for the image which is in the
+58:37 
+
+58:37 white uh white color okay so maybe it is
+58:40 
+
+58:40 not good for the eyes but yeah I I hope
+58:43 
+
+58:43 that's fine
+58:45 
+
+58:45 so what we are saying that if the
+58:47 
+
+58:47 priority of a is greater than the
+58:48 
+
+58:48 priority of B then a will run right I
+58:50 
+
+58:50 mean if that is on the top righty then
+58:52 
+
+58:52 it will run we will not run if both are
+58:54 
+
+58:54 equal then I will run in the round round
+58:56 
+
+58:56 fashion which means if both are in the
+58:58 
+
+58:58 same queue right if both are in the same
+58:59 
+
+58:59 queue which means both are equal
+59:01 
+
+59:01 priority means both are in the same
+59:02 
+
+59:02 queue
+59:10 
+
+59:10 right okay let me know if there is any
+59:13 
+
+59:13 doubt
+59:21 
+
+59:21 okay so uh I'm audible right let me know
+59:25 
+
+59:25 if my voice is not taken so when the job
+59:28 
+
+59:28 interests in the system it is placed in
+59:30 
+
+59:30 the highest parity that there also you
+59:31 
+
+59:31 know now see here once a job uses up its
+59:34 
+
+59:34 time slot at the given level regardless
+59:36 
+
+59:36 of how many times that it will move to
+59:38 
+
+59:38 move down to the queue right
+59:41 
+
+59:41 after some point uh after some period of
+59:44 
+
+59:44 time as move all the jobs in the system
+59:47 
+
+59:47 to the topmost cube see this rule this
+59:49 
+
+59:49 rule five this Rule 5 is very important
+59:51 
+
+59:51 that after some period of Time s move
+59:53 
+
+59:53 all the jobs in the system to the
+59:54 
+
+59:54 topmost cube right
+59:58 
+
+59:58 okay so I hope that is clear to everyone
+60:04 
+
+60:04 okay great now let's move further let me
+60:07 
+
+60:07 know if there is any route
+60:13 
+
+60:13 so let's just solve this question this
+60:15 
+
+60:15 question I have taken uh from University
+60:17 
+
+60:17 of Waterloo and let's just solve this
+60:19 
+
+60:19 question what this question is saying
+60:22 
+
+60:22 this question is saying this is again
+60:23 
+
+60:23 about the multi-level feedback you and
+60:25 
+
+60:25 after this question we will be following
+60:26 
+
+60:26 the uh gate P by quiz uh now you might
+60:29 
+
+60:29 be asking that why I am not doing the
+60:30 
+
+60:30 gate P by quiz for multi-load shoot by Q
+60:32 
+
+60:32 because I have not found any interesting
+60:33 
+
+60:33 pyq there right if there is no pyq that
+60:35 
+
+60:35 is related to any particular algorithm
+60:37 
+
+60:37 then we will be following some standard
+60:39 
+
+60:39 uh standard questions otherwise like I
+60:41 
+
+60:41 will try to convey the all the concepts
+60:43 
+
+60:43 from the uh P by equation only okay so
+60:45 
+
+60:45 since there was no good pyq that's why I
+60:47 
+
+60:47 have followed this by the way this
+60:49 
+
+60:49 multi-level feedback queue rules are
+60:50 
+
+60:50 killer to everyone right so this is a
+60:52 
+
+60:52 refined set of multi-level feeder cures
+60:56 
+
+60:56 ah so suppose an operating system uses a
+60:59 
+
+60:59 primitive multi-level feedback queue
+61:00 
+
+61:00 scheduler for the Simplicity the
+61:02 
+
+61:02 infinite number of labels okay that's
+61:03 
+
+61:03 very interesting now they are having
+61:05 
+
+61:05 infinite number of levels
+61:06 
+
+61:06 right I mean generally it doesn't happen
+61:08 
+
+61:08 but uh for the sake of uh question they
+61:11 
+
+61:11 are saying it new processes start at
+61:13 
+
+61:13 level zero a process that uses this
+61:15 
+
+61:15 entire Quantum at uh level I gets
+61:17 
+
+61:17 demoted to uh level I plus 1 which means
+61:19 
+
+61:20 you will be you will be going from I to
+61:22 
+
+61:22 I plus 1 when the entire entire Quantum
+61:24 
+
+61:24 is used right like this this was the
+61:27 
+
+61:27 rule of multi-level feeder Q is a
+61:29 
+
+61:29 process that does not use its entire
+61:31 
+
+61:31 Quantum move back to the level zero
+61:33 
+
+61:33 regardless of level that it has
+61:35 
+
+61:35 previously been a B net the schedule
+61:38 
+
+61:38 algorithm which means a process that
+61:40 
+
+61:40 does not use its entire quantum
+61:43 
+
+61:43 right which means like I mean after a
+61:45 
+
+61:45 certain time you will basically move or
+61:47 
+
+61:47 move the process to process zero
+61:50 
+
+61:50 the scheduling condom for the level I is
+61:52 
+
+61:52 2 power I uh time here which means the
+61:55 
+
+61:55 quantum here is two power zero units
+61:58 
+
+61:59 the quantum here
+62:02 
+
+62:02 is two power one here the Q value is 2
+62:04 
+
+62:04 power 2 something like this so for I
+62:06 
+
+62:06 they are saying that you are starting
+62:08 
+
+62:08 from Level zero and then for I there is
+62:10 
+
+62:10 two power I right
+62:12 
+
+62:12 initially there is one process in the
+62:14 
+
+62:14 system it requires total of nine ah nine
+62:17 
+
+62:17 time units of the running time before it
+62:18 
+
+62:18 get adjusted so initially there is only
+62:20 
+
+62:20 one process and then let's suppose P1
+62:22 
+
+62:22 and the bus time of the P1 is given to
+62:24 
+
+62:24 us P1 wash time
+62:29 
+
+62:29 is nine right that's what they are
+62:31 
+
+62:31 saying
+62:34 
+
+62:34 okay now what they are saying uh before
+62:37 
+
+62:37 it get exists
+62:41 
+
+62:41 it requires total of nine units of times
+62:43 
+
+62:43 after every two unit of running time the
+62:45 
+
+62:45 initial process will create a new
+62:47 
+
+62:47 process
+62:48 
+
+62:48 oh that's very interesting so after
+62:50 
+
+62:50 every two unit of uh time this initial
+62:52 
+
+62:52 process if it is running two unit of
+62:54 
+
+62:54 time then it will create a new process
+62:55 
+
+62:55 right
+62:56 
+
+62:56 okay
+62:58 
+
+62:58 these new process require only one unit
+62:60 
+
+62:60 of time running before the actual so
+63:02 
+
+63:02 every process it is creating it will be
+63:03 
+
+63:03 recording just one one minute of time
+63:05 
+
+63:05 note the process creation does not cause
+63:07 
+
+63:07 Redemption of the creating process
+63:10 
+
+63:10 okay
+63:12 
+
+63:12 none of the these process perform any
+63:14 
+
+63:14 blocking system call once uh what will
+63:17 
+
+63:17 the turnaround time for the initial
+63:18 
+
+63:18 process
+63:19 
+
+63:19 that is how long it will take for the
+63:21 
+
+63:21 initial process to finish
+63:23 
+
+63:23 okay so they are saying that after every
+63:26 
+
+63:26 two unit okay after
+63:30 
+
+63:30 every two units
+63:33 
+
+63:33 in units V
+63:38 
+
+63:38 or maybe P1
+63:40 
+
+63:40 right
+63:41 
+
+63:41 let's just call it P naught P naught uh
+63:45 
+
+63:45 just create
+63:47 
+
+63:47 a new process
+63:52 
+
+63:53 which is having the bus time has given
+63:54 
+
+63:54 right
+63:56 
+
+63:56 can you solve this question what will
+63:58 
+
+63:58 the turnaround time for P1 that's what
+63:60 
+
+63:60 they are asking
+64:03 
+
+64:03 let's just try to solve this question
+64:14 
+
+64:14 okay so let's just try to solve this
+64:16 
+
+64:16 question they are saying that already on
+64:18 
+
+64:18 time for people
+64:20 
+
+64:20 so uh I mean we can solve this question
+64:22 
+
+64:22 maybe let me just tell you that how from
+64:25 
+
+64:25 C from 0 to 1 what you will do let me
+64:27 
+
+64:27 just tell you see
+64:28 
+
+64:28 so this is having Time quantize 1 Q
+64:31 
+
+64:31 equal to one this is having time
+64:33 
+
+64:33 quantized Q equal to 2 this is having
+64:35 
+
+64:35 time context uh four something like this
+64:38 
+
+64:38 k equal to 2 power 2 this is Q equal to
+64:40 
+
+64:40 two power three something like this
+64:41 
+
+64:41 right
+64:44 
+
+64:44 it will go here and the remaining first
+64:46 
+
+64:47 time will be eight after one amount of
+64:49 
+
+64:49 time it the remaining was time of P
+64:51 
+
+64:51 naught will be 7 and it is here only
+64:54 
+
+64:54 right and at this point in time it will
+64:57 
+
+64:57 create one more process with the uh with
+65:01 
+
+65:01 the Quantum of one so it will create one
+65:03 
+
+65:03 more process so the process will be here
+65:04 
+
+65:04 right so P1 will be here let me know if
+65:07 
+
+65:07 that is fine to everyone
+65:08 
+
+65:08 so basically uh I mean after one and one
+65:11 
+
+65:11 amount of time or maybe after two amount
+65:12 
+
+65:12 of time so after
+65:15 
+
+65:15 two unit of time
+65:17 
+
+65:17 this is the scenario that P naught is
+65:20 
+
+65:20 having remaining was time this is the
+65:21 
+
+65:21 remaining
+65:26 
+
+65:26 bus time
+65:28 
+
+65:28 now interestingly
+65:30 
+
+65:30 this process has created one more
+65:33 
+
+65:33 process now as you uh as you can see how
+65:36 
+
+65:36 this algorithm works is like that will
+65:38 
+
+65:38 you be running this P node now or P1 now
+65:40 
+
+65:40 that's my question
+65:41 
+
+65:41 my question is that you will be running
+65:43 
+
+65:43 P naught or P1
+65:46 
+
+65:46 foreign
+65:54 
+
+65:54 obviously you will be running P1 that's
+65:56 
+
+65:56 interesting right so you will be running
+65:58 
+
+65:58 P1 yes you will be running P1 so that is
+66:01 
+
+66:01 why it will it will just pause this
+66:03 
+
+66:03 execution and then after three amount of
+66:06 
+
+66:06 time basically I mean that that is after
+66:08 
+
+66:08 two amount of time but after three
+66:10 
+
+66:10 amount of time P1 will get finished
+66:15 
+
+66:15 and this is three amount of time the
+66:17 
+
+66:17 story is same
+66:19 
+
+66:19 I mean this P naught will be just 7 only
+66:22 
+
+66:22 right and it has executed its Quantum
+66:24 
+
+66:24 only one so it will execute its one this
+66:27 
+
+66:27 Quantum one more time
+66:29 
+
+66:29 so it will it will execute this condom
+66:31 
+
+66:31 one more time and then it will say that
+66:33 
+
+66:33 okay maybe after uh four amount of time
+66:39 
+
+66:39 you will be having this as six
+66:45 
+
+66:45 right
+66:48 
+
+66:48 no uh sorry so basically after two
+66:52 
+
+66:52 amount of time you are responding
+66:53 
+
+66:53 spanning one more process and then after
+66:55 
+
+66:55 four amount of time this will be six
+66:57 
+
+66:57 years so since it has ah
+67:00 
+
+67:00 no uh this is not four after two amount
+67:03 
+
+67:03 of time you have run this after
+67:06 
+
+67:06 and then
+67:10 
+
+67:10 because P naught has run two amount of
+67:11 
+
+67:11 time
+67:13 
+
+67:13 and now the when the P naught is running
+67:16 
+
+67:16 two more amount of time then it will run
+67:17 
+
+67:17 it will it will create one more process
+67:19 
+
+67:19 which means when it is going from seven
+67:21 
+
+67:21 to five then only it will create one
+67:23 
+
+67:23 more process right so after two moment
+67:25 
+
+67:26 of time this is the this is the story
+67:27 
+
+67:27 but after three amount of time this will
+67:29 
+
+67:29 be the story right which is it is just
+67:31 
+
+67:31 seven only
+67:34 
+
+67:34 now after four amount of time
+67:37 
+
+67:37 right so
+67:38 
+
+67:38 P naught has currently run in this
+67:40 
+
+67:40 particular queue it has currently run at
+67:42 
+
+67:42 this point in time it is currently
+67:44 
+
+67:44 learned the remaining Quantum let me
+67:45 
+
+67:45 also also write remaining
+67:49 
+
+67:49 Q it's just one amount of time right
+67:52 
+
+67:52 see one P1 has run a p node has done one
+67:55 
+
+67:55 here one here and then total total time
+67:58 
+
+67:58 two unit of time has been expanded for p
+67:60 
+
+67:60 naught and one unit trend has been
+68:01 
+
+68:01 expanded for
+68:03 
+
+68:03 P1 is this clear
+68:06 
+
+68:06 and then this is the current story now
+68:08 
+
+68:08 after four amount of time after four
+68:11 
+
+68:11 amount of time you will be running this
+68:12 
+
+68:12 6 right and which means this quanta get
+68:15 
+
+68:15 completed
+68:17 
+
+68:17 now you will be moving the P naught here
+68:20 
+
+68:20 P node will be moved here now tell me
+68:24 
+
+68:24 when are you going to create one more
+68:25 
+
+68:26 process using this P node see as I said
+68:28 
+
+68:28 here if you are creating one more you
+68:30 
+
+68:30 initially it was 9 then after seven you
+68:33 
+
+68:33 will be when it is seven you will be
+68:35 
+
+68:35 creating one more process and when the
+68:37 
+
+68:37 remaining time is 5 only then you will
+68:38 
+
+68:38 you will create one more process so here
+68:40 
+
+68:40 the remaining time is six you will not
+68:41 
+
+68:41 create one more process right so now
+68:43 
+
+68:43 let's suppose after maybe some amount of
+68:46 
+
+68:46 time maybe after five amount of time
+68:51 
+
+68:51 five unit of time the P naught will be
+68:54 
+
+68:54 having ah the remaining time the P
+68:56 
+
+68:56 naught will be just 5 and the remaining
+68:59 
+
+68:59 quanta here it was 4 the remaining
+69:01 
+
+69:01 Contour is three this is the remaining
+69:03 
+
+69:03 condom let me say remaining content so
+69:06 
+
+69:06 here the remaining contest three now
+69:08 
+
+69:08 whenever whenever it is 5 you will
+69:09 
+
+69:09 create one more process
+69:11 
+
+69:11 right so here now you will you will be
+69:14 
+
+69:14 creating one more process so which means
+69:17 
+
+69:17 let me just go here maybe okay from 0 to
+69:20 
+
+69:20 1 and 0 like 1 to 2 you will be running
+69:22 
+
+69:22 this uh P naught and then at 2 there
+69:25 
+
+69:25 will be a child right uh
+69:29 
+
+69:29 yeah so from 0 to 1 1 to 2 you will be
+69:32 
+
+69:32 running
+69:35 
+
+69:35 then they are saying first child process
+69:36 
+
+69:36 yeah first child process is created at
+69:38 
+
+69:38 two at two you are creating the first
+69:40 
+
+69:40 child and then that two to three
+69:46 
+
+69:46 okay okay okay one thing is very very uh
+69:50 
+
+69:50 important to note here is that they are
+69:52 
+
+69:52 saying that the preemption is not
+69:54 
+
+69:54 happening
+69:55 
+
+69:55 okay these new processes require only
+69:57 
+
+69:57 one unit of time note the process
+69:59 
+
+69:59 creation does not cause the preemption
+70:01 
+
+70:01 of the Creator creating process
+70:04 
+
+70:04 okay which means if you are running some
+70:06 
+
+70:06 process then then you will you will
+70:08 
+
+70:08 start running the child once the quantum
+70:11 
+
+70:11 is completed that's what they are saying
+70:13 
+
+70:13 now it makes this question little easier
+70:17 
+
+70:17 yes yes so we will not prevent it okay
+70:24 
+
+70:24 so maybe I think you can see the
+70:27 
+
+70:27 question now so we will not print it
+70:29 
+
+70:29 because that's what the question is
+70:30 
+
+70:30 saying
+70:32 
+
+70:32 yes without the preemption
+70:34 
+
+70:34 so I think uh like now this question is
+70:37 
+
+70:37 little easier you will be running this
+70:39 
+
+70:39 uh for zero to one and then the process
+70:41 
+
+70:41 the first child will get created here
+70:43 
+
+70:43 but you will be completing your uh your
+70:44 
+
+70:44 Quantum then first child will be running
+70:46 
+
+70:46 and then uh you will you will run for
+70:48 
+
+70:48 the second uh second quantum and the
+70:51 
+
+70:51 second child might get created but
+70:52 
+
+70:52 doesn't matter I mean so you will be
+70:54 
+
+70:54 running a second child just after the
+70:55 
+
+70:55 quantum only and then uh third child
+70:57 
+
+70:57 will also be also be created second
+70:60 
+
+70:60 child will create a third here the two
+71:02 
+
+71:02 Childs are created but let's not worry
+71:03 
+
+71:03 about it you will be running those two
+71:05 
+
+71:05 Childs once the quantum is completed
+71:07 
+
+71:07 right and then uh this is very easy
+71:09 
+
+71:09 question then right if the if if there
+71:11 
+
+71:11 is no preemption if there is a
+71:12 
+
+71:12 prevention then this question becomes a
+71:14 
+
+71:14 little trickier
+71:16 
+
+71:16 right okay
+71:21 
+
+71:21 first time of the children is giving to
+71:22 
+
+71:23 us as one Quantum uh one only right they
+71:25 
+
+71:25 are saying the first time of the
+71:27 
+
+71:27 children is given to us as one
+71:29 
+
+71:29 see here one unit of time
+71:33 
+
+71:33 okay
+71:37 
+
+71:37 okay now let's just move to some of the
+71:39 
+
+71:39 gate question Maybe
+71:41 
+
+71:41 let's just move to this question which
+71:43 
+
+71:43 has been asked in Gate 1998
+71:46 
+
+71:46 so basically today I want I wanted to
+71:49 
+
+71:49 give you some interesting questions
+71:50 
+
+71:50 regarding multi-level feedback queue now
+71:53 
+
+71:53 I hope you understood understood what is
+71:55 
+
+71:55 multi-level feedback queue
+71:57 
+
+71:57 and you might have also understood what
+71:59 
+
+71:59 is multi-level key only without feedback
+72:01 
+
+72:01 it is very easy in the sense that the
+72:03 
+
+72:03 queues initially fixed here the queue is
+72:06 
+
+72:06 only only first queue right first Cube
+72:09 
+
+72:09 here the queue could be anything
+72:12 
+
+72:12 Q
+72:15 
+
+72:15 could be
+72:16 
+
+72:16 anything
+72:18 
+
+72:18 right
+72:19 
+
+72:19 now here we keep on shifting
+72:27 
+
+72:27 here here we do not shift and I mean we
+72:30 
+
+72:30 always run
+72:34 
+
+72:35 all processes
+72:39 
+
+72:39 of top priority queue
+72:46 
+
+72:46 right and here we keep on shifting I
+72:48 
+
+72:48 mean we will go ahead like that I mean
+72:50 
+
+72:50 that's what I I know that it is killing
+72:52 
+
+72:52 but I hope this is also clear to
+72:54 
+
+72:54 everyone right
+72:55 
+
+72:55 okay
+72:57 
+
+72:57 let me know if if there is any doubt
+73:02 
+
+73:02 cool now let's just move to uh some of
+73:05 
+
+73:05 the gate questions now mlq ml mlfq is
+73:08 
+
+73:08 interesting for the following region and
+73:10 
+
+73:10 you can you can read out this paragraph
+73:12 
+
+73:12 also right I will I will share the PDF
+73:13 
+
+73:14 you can read out this paragraph
+73:16 
+
+73:16 so what this question is saying given n
+73:17 
+
+73:17 process sharing a CPU in round robin
+73:19 
+
+73:19 fashion assuming that each process which
+73:22 
+
+73:22 is
+73:24 
+
+73:24 takes s seconds
+73:26 
+
+73:26 which means context switch time is also
+73:28 
+
+73:29 given to us context switch time
+73:36 
+
+73:36 as seconds
+73:37 
+
+73:37 and then what they are saying what must
+73:40 
+
+73:40 be the quantum size queue such that the
+73:42 
+
+73:42 overhead resulting from process
+73:44 
+
+73:44 switching is minimized
+73:46 
+
+73:46 okay so they're asking for Q such that
+73:49 
+
+73:49 the overhead is minimized
+73:51 
+
+73:51 but this at the same time each process
+73:53 
+
+73:53 is guaranteed to get a stun at the CPU
+73:56 
+
+73:56 at least for the for everyday seconds
+73:59 
+
+73:59 okay so they are saying that what should
+74:02 
+
+74:02 be this Q such that
+74:05 
+
+74:05 each process is guaranteed to get a
+74:07 
+
+74:07 strength at the CPU at least every 10
+74:10 
+
+74:10 seconds so in every 10 seconds you
+74:12 
+
+74:12 should be getting this uh you should be
+74:14 
+
+74:14 getting the chance
+74:16 
+
+74:16 then what must be the quantum size queue
+74:23 
+
+74:23 okay so yeah that's little interesting
+74:25 
+
+74:25 question do you want to give it a try
+74:29 
+
+74:29 maybe just solve it for a few seconds
+74:31 
+
+74:31 and then then I will solve it
+74:35 
+
+74:35 okay
+75:11 
+
+75:11 so basically they are asking that that
+75:14 
+
+75:14 after every 10 seconds after every T
+75:17 
+
+75:17 seconds each process should get time uh
+75:18 
+
+75:18 should get a chance which means uh like
+75:21 
+
+75:21 Let Me Maybe clarify the question more
+75:23 
+
+75:23 so this is the P1
+75:25 
+
+75:25 and there will be some time in the
+75:26 
+
+75:26 contact switch then this is P2 there
+75:28 
+
+75:28 will be some time in the context is
+75:30 
+
+75:30 there will be P3 there will some time in
+75:32 
+
+75:32 the context this this is let's suppose
+75:34 
+
+75:34 P4 and let's Suppose there are only four
+75:36 
+
+75:36 processes or something like this then P1
+75:38 
+
+75:38 let's suppose get chance here again
+75:39 
+
+75:39 right so there's just some time in the
+75:41 
+
+75:41 context now they are saying that after
+75:43 
+
+75:43 every T seconds P1 should get again
+75:45 
+
+75:45 chance which means from here to here at
+75:48 
+
+75:48 least this should be T this should be t
+75:51 
+
+75:51 and then each process is running for Q
+75:53 
+
+75:53 amount of time and then contact switch
+75:55 
+
+75:55 time is s
+75:59 
+
+75:59 right
+76:00 
+
+76:00 that's what they are saying
+76:08 
+
+76:08 so what is the relation between t s and
+76:11 
+
+76:11 Q
+76:14 
+
+76:14 is question related to everyone
+76:24 
+
+76:24 okay so I hope question is killer to
+76:26 
+
+76:26 everyone now let me just try solving it
+76:30 
+
+76:30 see what they are saying it's easy
+76:33 
+
+76:33 question I mean ah not very tough
+76:35 
+
+76:35 question they are just saying that ah
+76:37 
+
+76:37 some parameters are given consider a n
+76:39 
+
+76:39 process so let's suppose these are the
+76:40 
+
+76:40 end process P1 right P1 is running for
+76:43 
+
+76:43 certain certain time and there is a time
+76:45 
+
+76:45 for the context which that I am wasting
+76:47 
+
+76:47 basically right this is the time that we
+76:49 
+
+76:49 are wasting because of the contact
+76:50 
+
+76:50 switch
+76:51 
+
+76:51 and then P2 is running
+76:54 
+
+76:54 and there is certain time we are wasting
+76:56 
+
+76:56 because of the contact search
+76:59 
+
+76:59 then P3 is running
+77:03 
+
+77:03 then there is certain time we are
+77:04 
+
+77:04 wasting for the contact switch
+77:09 
+
+77:09 and then P4 is running and so on and
+77:12 
+
+77:12 let's suppose uh finally PN is running
+77:16 
+
+77:16 and then there is certain time you are
+77:17 
+
+77:17 wasting for the contract switch
+77:19 
+
+77:19 and then P1 start getting get running
+77:21 
+
+77:21 again so this is P1
+77:25 
+
+77:25 so from here till here how much time do
+77:28 
+
+77:28 you have this should be T this should
+77:30 
+
+77:30 not be uh more than T that's what they
+77:32 
+
+77:32 are saying right whatever time it is so
+77:35 
+
+77:35 this should not be more than T so what
+77:36 
+
+77:36 what is that this time this is s this is
+77:39 
+
+77:39 q
+77:40 
+
+77:40 and if I just measure this time so I
+77:43 
+
+77:43 think uh between if there are less
+77:46 
+
+77:46 suppose if there let's suppose only
+77:47 
+
+77:47 three processes then there are two times
+77:49 
+
+77:49 s sorry uh if there are let's suppose
+77:52 
+
+77:52 three processes which means
+77:54 
+
+77:54 if not n processes let's Suppose there
+77:56 
+
+77:56 are just three processes which means
+77:58 
+
+77:58 something like this
+77:60 
+
+78:00 see
+78:05 
+
+78:05 let's just see if there are three
+78:07 
+
+78:07 processes then what is happening right
+78:08 
+
+78:08 and then we will just generalize for the
+78:10 
+
+78:10 n
+78:13 
+
+78:13 foreign
+78:19 
+
+78:19 so if there are three processes then how
+78:21 
+
+78:21 many times you are having this s and how
+78:22 
+
+78:22 many time you are having this Q
+78:27 
+
+78:27 you can easily see
+78:30 
+
+78:30 that s is coming three times Q is coming
+78:33 
+
+78:33 two times right so basically 2q plus 3s
+78:37 
+
+78:37 if there are three processors similarly
+78:39 
+
+78:39 if there are n processes so n minus 1 Q
+78:41 
+
+78:41 Plus n s this is the time this is the
+78:44 
+
+78:44 time that we are talking about this time
+78:46 
+
+78:46 should not exceed T which means that
+78:50 
+
+78:50 this time should be lesser than equal to
+78:52 
+
+78:52 T that's that's that is our demand okay
+78:54 
+
+78:54 that's the question says
+78:57 
+
+78:57 what this question is saying this time
+78:60 
+
+78:60 should be lesser than equal to T
+79:02 
+
+79:02 so uh then they're asking that how to
+79:04 
+
+79:04 you know how to solve this question I
+79:06 
+
+79:06 mean what is the answer for the
+79:09 
+
+79:09 particular parameters
+79:16 
+
+79:16 okay so I think you can now answer this
+79:21 
+
+79:21 uh so this is NS plus n minus 1 Q into
+79:24 
+
+79:24 is less than equal to T so that's the
+79:26 
+
+79:26 equation we have so using this equation
+79:28 
+
+79:28 you can say that a is the correct answer
+79:30 
+
+79:30 Q is less than equal to Q is less than
+79:33 
+
+79:33 equal to T minus NS upon n minus 1 so
+79:37 
+
+79:37 that's that is the relation between all
+79:38 
+
+79:38 of this right
+79:40 
+
+79:40 very easy question it is just that you
+79:42 
+
+79:42 have different parameters and then you
+79:44 
+
+79:44 want to evaluate it
+79:46 
+
+79:46 okay
+79:47 
+
+79:47 let's move to another question this
+79:50 
+
+79:50 question is asked in Gate 2003 very nice
+79:52 
+
+79:53 question I have taken some interesting
+79:54 
+
+79:54 questions only in scheduling generally
+79:56 
+
+79:56 like the questions are not very tough so
+79:58 
+
+79:58 I have taken best out of them which
+80:00 
+
+80:00 means like which the questions which are
+80:02 
+
+80:02 considered to be tough okay
+80:06 
+
+80:06 yes a month that is correct now let's
+80:09 
+
+80:09 just solve this question what they are
+80:10 
+
+80:10 saying
+80:11 
+
+80:11 so in this question they are saying a
+80:13 
+
+80:13 uniprocessor computer only has two
+80:15 
+
+80:15 processes both of which alternate 10
+80:18 
+
+80:18 millisecond CPU was time with 90
+80:20 
+
+80:20 millisecond IO bus time so they are
+80:23 
+
+80:23 saying only two processors are there
+80:25 
+
+80:25 okay P1 and P2 now P1 is saying that 10
+80:28 
+
+80:29 millisecond CPU
+80:30 
+
+80:30 and 90 millisecond washed right so i i o
+80:35 
+
+80:35 time basically IO washed and then 10
+80:37 
+
+80:37 millisecond CPU
+80:39 
+
+80:39 and 90 millisecond IO
+80:43 
+
+80:43 that's what T2 P2 also says both the
+80:45 
+
+80:45 processes were created nearly at the
+80:47 
+
+80:47 same time
+80:48 
+
+80:48 the io of the both the processors can
+80:51 
+
+80:51 proceed in parallel okay that's very
+80:53 
+
+80:53 very good news that IU can proceed in
+80:55 
+
+80:55 the parallel why maybe because I have
+80:57 
+
+80:57 multiple multiple input type or output
+80:59 
+
+80:59 devices or maybe because these
+81:01 
+
+81:01 processors are interested in different
+81:02 
+
+81:02 different i o maybe this is interested
+81:04 
+
+81:04 in print
+81:05 
+
+81:05 this is interested in let's suppose uh
+81:08 
+
+81:08 any other IO may be scanner
+81:13 
+
+81:13 which of the following scheduling
+81:14 
+
+81:14 strategies will result in at least CPU
+81:18 
+
+81:18 in the least CPU utilization over a
+81:20 
+
+81:20 period of time for the system
+81:23 
+
+81:23 what is CPU utilization CPU utilization
+81:26 
+
+81:26 is that uh in the unleash the
+81:28 
+
+81:28 utilization CPU utilization is that how
+81:32 
+
+81:32 much I am using CPU versus how much time
+81:34 
+
+81:34 I'm this process is totally uh total uh
+81:37 
+
+81:37 spending so basically how much time CPU
+81:39 
+
+81:39 is uh uh is utilized upon how much time
+81:43 
+
+81:43 I am spending in the system
+81:45 
+
+81:45 right
+81:47 
+
+81:47 do you want to spend a few minutes in
+81:49 
+
+81:49 this
+81:57 
+
+81:57 so I think we need to do it uh maybe uh
+82:01 
+
+82:01 with that options only let's just try
+82:02 
+
+82:02 with the first come first serve okay can
+82:05 
+
+82:05 you try with the first come first so
+82:18 
+
+82:18 okay let's just try with the first come
+82:19 
+
+82:19 first cell that's very interesting
+82:21 
+
+82:21 question so uh let's just see what's
+82:24 
+
+82:24 going to happen with the first
+82:24 
+
+82:24 compressor
+82:27 
+
+82:27 so see uh both the processors are coming
+82:30 
+
+82:30 at the same time so let's suppose it is
+82:31 
+
+82:31 P1 or P1 and P2 or maybe if you want you
+82:34 
+
+82:34 can you can say p naught and P1 I mean
+82:36 
+
+82:36 it is just numbering so this P1 and P2
+82:38 
+
+82:38 both are coming at the first time so I
+82:40 
+
+82:40 will say like in the fcfs
+82:44 
+
+82:44 from 0 to 10 0 to 10 since it is it will
+82:48 
+
+82:48 be running P1 and then from 10 to 20 you
+82:52 
+
+82:52 will be running P2 but after this 10 P1
+82:55 
+
+82:56 is doing IO right now P1 is doing I O
+82:58 
+
+82:58 and P1 will come back after 100 or after
+83:01 
+
+83:01 90 which means P1 will come back after
+83:03 
+
+83:03 90 which means at 100 P1 will come back
+83:05 
+
+83:05 so P1 will come back here
+83:08 
+
+83:08 let's just collect everyone P1 will come
+83:10 
+
+83:10 here
+83:11 
+
+83:11 P1
+83:13 
+
+83:14 will
+83:15 
+
+83:15 come back
+83:18 
+
+83:18 here
+83:19 
+
+83:19 now similarly P2 will come back after 90
+83:22 
+
+83:22 I mean 20 plus 90 which is one one zero
+83:24 
+
+83:24 so P2 will come back here
+83:28 
+
+83:28 okay let's suppose it is 1 1 0 and then
+83:31 
+
+83:31 P2 will come back here
+83:38 
+
+83:38 now what they are saying that initially
+83:40 
+
+83:40 if you're running it from 0 to 10 and
+83:42 
+
+83:42 then 10 to 20 like that is fine but P1
+83:45 
+
+83:45 will go for Io and P1 will come after
+83:47 
+
+83:47 100 after I mean at this point in time
+83:49 
+
+83:49 P2 will come at this point in time but
+83:51 
+
+83:51 in between what you will be doing can
+83:52 
+
+83:52 anyone tell me in between what you are
+83:54 
+
+83:54 doing
+83:55 
+
+83:55 the CPU is just idea right I mean you
+83:57 
+
+83:57 cannot run any any of the process so
+83:59 
+
+83:59 this is the ideal time this is you you
+84:01 
+
+84:02 you are
+84:04 
+
+84:04 not I mean
+84:06 
+
+84:06 you mean CPU CPU is not doing anything
+84:08 
+
+84:08 right CPU is not doing anything
+84:18 
+
+84:18 is this fine to everyone
+84:23 
+
+84:23 let me know
+84:27 
+
+84:27 yeah that is fine right so CP will not
+84:29 
+
+84:29 be doing and not be doing anything so
+84:31 
+
+84:31 basically out of 100 I mean you can take
+84:34 
+
+84:34 any cycle it cycle means you can take
+84:36 
+
+84:36 any uh any time for the utilization
+84:38 
+
+84:38 utilization means that how much time CPU
+84:41 
+
+84:41 you are utilizing okay ah CPU
+84:43 
+
+84:43 utilization CPU is running how much time
+84:46 
+
+84:46 C2 CPU is running
+84:50 
+
+84:50 upon total time
+84:54 
+
+84:54 when CPU is turned on CPU is basically
+84:57 
+
+84:57 on okay CPU is on
+84:60 
+
+84:60 so CPU is running for let's suppose 20
+85:02 
+
+85:02 uh 20 milliseconds out of out of this
+85:05 
+
+85:05 100 you can take this 100 so you will
+85:07 
+
+85:07 see this is this is the CPU utilization
+85:09 
+
+85:09 here right currently this is the CPU
+85:11 
+
+85:11 utilization
+85:18 
+
+85:18 so basically what is happening here let
+85:20 
+
+85:20 me just tell you uh that P1 you are
+85:22 
+
+85:22 running right for the 10 10 unit of time
+85:26 
+
+85:26 oh sorry
+85:28 
+
+85:28 so
+85:37 
+
+85:37 you are running P1 for 10 unit of time
+85:39 
+
+85:39 you are running P2 for 10 unit time 0 to
+85:41 
+
+85:41 10 and then 10 to 20. then P1 will come
+85:44 
+
+85:44 after 90 millisecond which means P1 will
+85:46 
+
+85:46 come here right which is at 100 at 100
+85:49 
+
+85:49 P1 will come it will say Okay I I want
+85:51 
+
+85:51 to run 10 millisecond P2 will come at uh
+85:54 
+
+85:54 at 1 1 naught so P2 will come here which
+85:56 
+
+85:56 is one unit node so P2 will come here it
+85:58 
+
+85:59 will run for 10 milliseconds so which is
+86:00 
+
+86:00 110. now P1 is is now disappeared and P1
+86:03 
+
+86:03 will come at 200 all right all of the
+86:06 
+
+86:06 sudden P1 will come at 200 so P1 will
+86:08 
+
+86:08 come at 200 now
+86:10 
+
+86:10 and now P1 will run and then P2 will
+86:13 
+
+86:13 come at 2 1 naught so this is 2 2 1 node
+86:16 
+
+86:16 and people P2 will come and then both
+86:18 
+
+86:18 will get disappeared and then P1 will
+86:20 
+
+86:20 all of the sudden P1 will come at 300
+86:22 
+
+86:22 right P1 will come at 300 like that you
+86:24 
+
+86:24 are running
+86:25 
+
+86:25 so CPU is ideal here as you can clearly
+86:28 
+
+86:28 see CPU is ideal here CPU is ideal here
+86:30 
+
+86:30 also CP is Idle here also so you can
+86:33 
+
+86:33 take any any pointer um like any cycle
+86:36 
+
+86:36 cycle in a sense like uh I mean whenever
+86:40 
+
+86:40 it is repeating just take one of one of
+86:42 
+
+86:42 the cycle maybe maybe till this point
+86:43 
+
+86:43 you can take right or maybe till this
+86:46 
+
+86:46 point you can take because ah this this
+86:48 
+
+86:48 is as you you can say this is just one
+86:49 
+
+86:49 cycle
+86:50 
+
+86:50 can you take till this point it does not
+86:53 
+
+86:53 make sense to take this point only right
+86:55 
+
+86:55 because it is not a cycle so basically
+86:57 
+
+86:57 take one cycle only which means take
+86:60 
+
+86:60 either this because this is repeating
+87:02 
+
+87:02 this is a repeating pattern or maybe you
+87:04 
+
+87:04 if you if you cannot visualize that this
+87:06 
+
+87:06 is repeating maybe someone is saying
+87:07 
+
+87:07 that see this is also repeating I mean
+87:09 
+
+87:09 you you are repeating this this chunk of
+87:10 
+
+87:11 two then that is fine I mean that is
+87:12 
+
+87:12 fine you can take this cycle also so in
+87:14 
+
+87:14 this particular 200 your total running
+87:16 
+
+87:16 out of which 10 10 20
+87:20 
+
+87:20 30 40 you are utilizing the CPU which
+87:24 
+
+87:24 means again this is 20 upon 100 which is
+87:27 
+
+87:27 again it is uh I think you can say 20
+87:29 
+
+87:29 percentage
+87:31 
+
+87:31 right
+87:32 
+
+87:32 it is clear to everyone let me know
+87:36 
+
+87:36 let me know if that is fine
+87:39 
+
+87:39 mayok is saying 40 upon 120 40
+87:45 
+
+87:45 .
+87:48 
+
+87:48 okay uh there are different different
+87:49 
+
+87:50 doubts uh so month is saying sir CPU
+87:51 
+
+87:51 should run now until P2 come P to come
+87:54 
+
+87:54 back so till 110.
+87:57 
+
+87:57 CPU should run until P to come back so
+87:60 
+
+87:60 one one zero
+88:02 
+
+88:02 okay this is 120 sorry
+88:04 
+
+88:04 CPU shouldn't tell uh
+88:08 
+
+88:08 you know CPU is always running I mean CP
+88:10 
+
+88:10 is ideal or no that's the question so CP
+88:12 
+
+88:12 is Idle here because it has nothing to
+88:13 
+
+88:13 do
+88:14 
+
+88:14 right I mean in in between this there is
+88:17 
+
+88:17 no no process that you have so it has
+88:18 
+
+88:18 nothing to do so that's why CPU is ideal
+88:20 
+
+88:20 here
+88:22 
+
+88:22 right I hope that is easy easy question
+88:24 
+
+88:24 uh you you are able to understand it
+88:26 
+
+88:26 right
+88:28 
+
+88:28 okay now let's just analyze the same
+88:30 
+
+88:30 thing using some different uh different
+88:33 
+
+88:33 uh scheduling criteria which is soft as
+88:35 
+
+88:35 remaining times first okay so using the
+88:38 
+
+88:38 shortest remaining time first let's just
+88:40 
+
+88:40 Analyze This
+88:54 
+
+88:54 so what is happening P1 is running 10
+88:56 
+
+88:56 CPU and then 90 IU similarly for P2
+89:00 
+
+89:00 right P2 is also running 10 CPU and then
+89:03 
+
+89:03 90 IU do you want to try it just try it
+89:06 
+
+89:06 for few seconds then I will I will just
+89:08 
+
+89:08 come to this right so using shortest
+89:10 
+
+89:10 remaining time first
+89:19 
+
+89:19 okay like interestingly like there is
+89:22 
+
+89:22 nothing to try here because this is same
+89:23 
+
+89:23 as fcfs
+89:29 
+
+89:29 right I mean because both the processes
+89:32 
+
+89:32 are having uh same arrival time and the
+89:34 
+
+89:34 both the processes are having same uh
+89:36 
+
+89:36 Bus Time CPU bus time so since both the
+89:38 
+
+89:38 processors are having same CPU bursting
+89:40 
+
+89:40 this is same as fcfs right so let me
+89:43 
+
+89:43 just write here this is same as
+89:55 
+
+89:55 both processes
+90:07 
+
+90:07 okay let's just see what are the
+90:09 
+
+90:09 different criteria they are saying see
+90:11 
+
+90:11 static policy scheduling with different
+90:13 
+
+90:13 priorities for two process what does
+90:16 
+
+90:16 this mean static priority scheduling
+90:18 
+
+90:18 which is uh they want to have different
+90:21 
+
+90:21 priority for two processes okay they
+90:23 
+
+90:23 want to give some different priority and
+90:25 
+
+90:25 the priority is fixed they don't want to
+90:26 
+
+90:26 change the priority right
+90:29 
+
+90:29 so this is option C let's just analyze
+90:31 
+
+90:31 this and uh P1 and P2 both are something
+90:34 
+
+90:34 like this right
+90:40 
+
+90:40 do you want to try it uh just for few
+90:42 
+
+90:42 seconds
+90:44 
+
+90:44 let's suppose P1 is having the higher
+90:45 
+
+90:45 priority okay process one is having the
+90:47 
+
+90:47 hyper ID you can take any process
+90:48 
+
+90:48 because both identical so suppose
+90:51 
+
+90:51 suppose P1 has higher priority because
+90:55 
+
+90:55 both identical I mean you do not need to
+90:57 
+
+90:57 analyze but the P1 is having iPad is
+90:58 
+
+90:59 then P2 is having iPad since both are
+91:00 
+
+91:00 identical I'm supposing that P1 is
+91:02 
+
+91:02 having higher priority
+91:05 
+
+91:05 which means you will run P1 first
+91:09 
+
+91:09 will there be any difference
+91:16 
+
+91:16 right I don't think there will be any
+91:17 
+
+91:17 difference this is also same as fcfs
+91:21 
+
+91:21 you will be running P1 and then then you
+91:24 
+
+91:24 will learn P2 I mean this P1 is having
+91:26 
+
+91:26 higher priority so you will always
+91:27 
+
+91:27 running paid P1 I mean if there is a
+91:29 
+
+91:29 choice between P1 and P2 you will run P1
+91:30 
+
+91:30 right so see if their choice when you
+91:33 
+
+91:33 initially you have choice between P1 but
+91:35 
+
+91:35 here at this moment there is no choice
+91:37 
+
+91:37 because P1 will come first P2 will even
+91:39 
+
+91:39 come later so there was no choice so you
+91:40 
+
+91:40 will run P1 P2 so I mean this is exactly
+91:43 
+
+91:43 same as fcfs initially there was just a
+91:45 
+
+91:45 confusion uh and then after it there is
+91:47 
+
+91:47 no confusion right after that there is
+91:49 
+
+91:49 at this hundred since only P1 is
+91:51 
+
+91:51 available you will you will run this
+91:52 
+
+91:52 right
+91:53 
+
+91:53 let me know if that is killer to
+91:55 
+
+91:55 everyone
+92:03 
+
+92:03 yes uh that's that's correct uhudi
+92:07 
+
+92:07 so now let's just go to the option D
+92:09 
+
+92:09 which is round robin scheduling with
+92:11 
+
+92:11 term counter of five millisecond okay
+92:16 
+
+92:16 so let's just you know
+92:24 
+
+92:24 and P1 and P2 are given to us something
+92:27 
+
+92:27 like this
+92:37 
+
+92:37 P1 is um having tan CPU and then 90 i o
+92:41 
+
+92:41 do you want to try it so round loading
+92:43 
+
+92:43 scheduling the time counter family
+92:45 
+
+92:45 second everyone is running just five
+92:46 
+
+92:46 milliseconds and that's round rounding
+92:48 
+
+92:48 schedule
+92:50 
+
+92:50 that's interesting do you want to write
+92:55 
+
+92:55 okay let me just try it
+92:57 
+
+92:57 see from from 0 to 5 you will be running
+93:00 
+
+93:00 P1 okay let's suppose P1
+93:03 
+
+93:03 from 0 to 5 and then maybe let me make
+93:07 
+
+93:07 little more clear diagram
+93:17 
+
+93:17 okay from this is 0 Let's suppose this
+93:20 
+
+93:20 is 5.
+93:22 
+
+93:22 okay from 0 to 5 you will be running P1
+93:26 
+
+93:26 and then suddenly you want to run P2
+93:28 
+
+93:28 from 5 to 10 that's fine write from 5 to
+93:31 
+
+93:31 10 you want to ruin P2 then since it is
+93:33 
+
+93:33 round robin you will be again running P1
+93:35 
+
+93:35 for uh 10 to 15.
+93:41 
+
+93:41 and then you will be running P2 for 15
+93:43 
+
+93:43 to 20. now interestingly after this
+93:46 
+
+93:46 point in time neither P1 is available
+93:48 
+
+93:48 not P2 is available right so 20. so P1
+93:51 
+
+93:51 is not available after this month in
+93:52 
+
+93:52 time and P2 is not available
+94:11 
+
+94:11 great so at 105 P1 will come
+94:14 
+
+94:14 this is let's suppose 1.5 now P1 will
+94:16 
+
+94:16 suddenly appear and P2 will come after
+94:19 
+
+94:19 90 which is as at one one zero so okay
+94:21 
+
+94:21 so P1 will run for a 5 unit of time
+94:24 
+
+94:24 which is let's suppose that is one one
+94:25 
+
+94:25 zero and now suddenly P2 has repeated
+94:27 
+
+94:27 like luckily I I also have P2 here so I
+94:30 
+
+94:30 will be running P2 right
+94:31 
+
+94:31 because P2 will come at one one zero so
+94:33 
+
+94:33 basically this is one one five and then
+94:36 
+
+94:36 P1 which is one one zero
+94:39 
+
+94:39 sorry 1 to 0 and then P2 which is one to
+94:43 
+
+94:43 five
+94:44 
+
+94:44 right it is just that like I mean I do
+94:47 
+
+94:47 have a gap I do have a gap Gap here and
+94:51 
+
+94:51 then then earlier in fcfs what I was
+94:54 
+
+94:54 doing from 0 to 20 I was doing and then
+94:56 
+
+94:56 at 100 this P1 was available but it is
+94:58 
+
+94:59 available at here at 105 that is fine
+95:01 
+
+95:01 right I think it will keep on going so
+95:03 
+
+95:03 uh now again there will be some Gap and
+95:05 
+
+95:05 then P1 will be available after certain
+95:06 
+
+95:06 point in time so I think uh so P1 will
+95:09 
+
+95:09 be available after a certain point in
+95:10 
+
+95:10 time then P1 P2 P1 P2 something like
+95:12 
+
+95:12 this right so this will keep on
+95:14 
+
+95:14 happening so can you tell me one cycle
+95:18 
+
+95:18 so basically uh you can say that this is
+95:22 
+
+95:22 repeating something like this so you
+95:24 
+
+95:24 will be starting from here
+95:25 
+
+95:25 till maybe here this is repeating right
+95:28 
+
+95:28 this this kind of pattern is repeating
+95:30 
+
+95:30 so let's just take it so which means you
+95:32 
+
+95:32 will see that
+95:34 
+
+95:34 you are running 105 out of 105 how much
+95:37 
+
+95:37 you are actually actually utilizing 20.
+95:40 
+
+95:40 so uh 20 divided by 100 is greater than
+95:43 
+
+95:43 20 divided by 105 is greater I think 20
+95:45 
+
+95:45 divided by 100 is greater right so
+95:47 
+
+95:47 that's why fcfs is having the good
+95:49 
+
+95:49 utilization and everyone was having just
+95:51 
+
+95:51 like fcfs this is having the least
+95:53 
+
+95:53 utilization right so RR is having
+95:57 
+
+95:57 is having least utilization
+96:06 
+
+96:06 okay
+96:07 
+
+96:07 let me know if that is clear to everyone
+96:12 
+
+96:12 oh fine
+96:14 
+
+96:14 so let's just see the answer I think
+96:17 
+
+96:17 your answer is D because round robin is
+96:18 
+
+96:18 having the least utilization
+96:20 
+
+96:20 great very nice question right I mean
+96:23 
+
+96:23 with this question you you get to
+96:24 
+
+96:24 practice different different algorithm
+96:26 
+
+96:26 also the the combined the CPU and I O
+96:28 
+
+96:28 bound right
+96:30 
+
+96:30 okay
+96:35 
+
+96:35 let's solve this question
+96:38 
+
+96:38 this question is saying consider three
+96:40 
+
+96:40 processes all arriving at time 0 with
+96:43 
+
+96:43 total execution time of 10 20 and 30.
+96:45 
+
+96:45 okay units respectively each process
+96:48 
+
+96:48 spends first 20 percent okay so uh we
+96:51 
+
+96:51 are saying all arriving at Time Zero
+96:53 
+
+96:53 with total execution time of 10 20 and
+96:55 
+
+96:55 30. so let's suppose these are the three
+96:57 
+
+96:57 processes that I have okay uh let me
+96:59 
+
+96:59 name this process one two three cool so
+97:02 
+
+97:02 let me name this process P1 P2 P3
+97:06 
+
+97:06 now this is the total wash time that is
+97:08 
+
+97:08 given to us
+97:09 
+
+97:09 okay so uh by the way like uh please do
+97:13 
+
+97:13 help us in uh in just liking and sharing
+97:16 
+
+97:16 the video because it will help us to
+97:18 
+
+97:18 reach more audience and it will
+97:19 
+
+97:19 obviously motivate us okay so if you if
+97:22 
+
+97:22 you like the content then please help us
+97:24 
+
+97:24 to reach to more audience
+97:27 
+
+97:27 so P1 is spending 10 unit of time 20
+97:31 
+
+97:31 units of time and this is 13 of them
+97:32 
+
+97:32 this is total watch time that you have
+97:34 
+
+97:34 now they are saying 20 of execution time
+97:36 
+
+97:36 each process is spent first 20 execution
+97:39 
+
+97:39 time IO first you are doing I you okay
+97:41 
+
+97:41 are you
+97:43 
+
+97:43 and then what you are doing
+97:48 
+
+97:48 next you are doing
+97:52 
+
+97:52 uh next 70 percent time uh doing
+97:55 
+
+97:55 computation ten percent then again are
+97:57 
+
+97:57 you okay so CPU seventy percent and then
+98:00 
+
+98:00 this i o 10 percent and then 20 percent
+98:07 
+
+98:07 okay this is 20 and then IO again 10
+98:10 
+
+98:10 that's what you are doing that's what
+98:12 
+
+98:12 they are saying right
+98:13 
+
+98:13 operating system uses a shortest
+98:15 
+
+98:15 remaining time compute time first so
+98:17 
+
+98:17 srtf so it is remaining time first
+98:21 
+
+98:21 I'll introduce a new process either when
+98:23 
+
+98:23 the running process get blocked on IU or
+98:26 
+
+98:26 when the running process finishes its
+98:28 
+
+98:28 compute first compute first
+98:31 
+
+98:31 okay they are saying should use a new
+98:33 
+
+98:33 process either when the running process
+98:35 
+
+98:35 get blocked on iO or when the running
+98:37 
+
+98:37 process finishes is is a compute bust
+98:39 
+
+98:39 which means the running process is
+98:41 
+
+98:41 finished good
+98:44 
+
+98:44 now assume that I O operations can be
+98:46 
+
+98:46 overlapped as much as possible so there
+98:48 
+
+98:48 is no problem in IU because there are
+98:50 
+
+98:50 multiple multiple input output devices
+98:51 
+
+98:51 that we have what percentage of all time
+98:54 
+
+98:54 CPU or remain idea so that's very nice
+98:56 
+
+98:56 question let's just try doing this
+98:58 
+
+98:58 question okay so this is the data that
+98:59 
+
+98:59 we have
+99:07 
+
+99:07 Maybe
+99:16 
+
+99:16 okay so this is the data that we have
+99:19 
+
+99:19 and then they have asked few questions
+99:22 
+
+99:22 so uh 20 IO means if you take the 20 of
+99:25 
+
+99:25 this this is two this is seven this is
+99:27 
+
+99:27 ten uh this is one right here that is it
+99:30 
+
+99:30 is 4 this is uh seven uh 20 like if you
+99:34 
+
+99:34 take the 10 percent W2 then what is
+99:36 
+
+99:36 remaining
+99:37 
+
+99:38 this is six I think 14 is remaining
+99:39 
+
+99:39 right and 70 is 14 only so similarly
+99:42 
+
+99:42 this will be 6 20 will be six ten
+99:45 
+
+99:45 percent is three and this is nine then
+99:47 
+
+99:47 21 is remaining and this is the seventy
+99:49 
+
+99:49 percent right so the these are the bus
+99:51 
+
+99:51 times that I have
+99:53 
+
+99:53 now initially uh I think all the
+99:56 
+
+99:56 processes are arriving at the time zero
+99:57 
+
+99:57 okay so initially I do not have any
+99:60 
+
+99:60 anything to run on the CPU it is running
+100:02 
+
+100:02 I mean all the processes are there but
+100:04 
+
+100:04 it wants to do IO it wants to also do it
+100:06 
+
+100:06 also wants to do value so let's just see
+100:08 
+
+100:08 that what is happening
+100:09 
+
+100:09 with this so everyone wants to do IO
+100:11 
+
+100:11 initially right
+100:13 
+
+100:13 okay so from 0 to 2 there is no no
+100:17 
+
+100:17 process available with me let me make
+100:19 
+
+100:19 the
+100:21 
+
+100:21 big chart
+100:27 
+
+100:27 okay from 0 to 2 no process is available
+100:30 
+
+100:30 with me and then processor available
+100:32 
+
+100:32 after two because the io of the at least
+100:34 
+
+100:34 one of the process will get finished
+100:38 
+
+100:38 now from 0 to 2 nothing was available so
+100:41 
+
+100:41 I'm just making it uh blocked okay I
+100:43 
+
+100:43 mean CPU was blocked and then at two I'm
+100:47 
+
+100:47 I'm saying that this IO is finished and
+100:49 
+
+100:49 then this is this wants to run 4 7 unit
+100:51 
+
+100:51 of time
+100:53 
+
+100:53 now at 2 since I do not have any choice
+100:56 
+
+100:56 so I will anyway run this right I will
+100:58 
+
+100:58 run this since it is also smallest so I
+101:00 
+
+101:00 think I will run this for the seven
+101:01 
+
+101:01 minute of time so P1 will get Run for
+101:03 
+
+101:03 the saving unit of time this is 9.
+101:06 
+
+101:06 let me know if that is fine to everyone
+101:10 
+
+101:10 okay if there is any doubt please let me
+101:12 
+
+101:12 know
+101:14 
+
+101:14 so initially everyone uh is there in the
+101:17 
+
+101:17 in in the io and then after two units of
+101:20 
+
+101:20 time you will be running it
+101:23 
+
+101:23 now you will be running uh this one till
+101:26 
+
+101:26 nine because it is even smallest
+101:29 
+
+101:29 now after nine
+101:30 
+
+101:30 okay after nine what you will be doing
+101:33 
+
+101:33 you will be saying that okay let me now
+101:35 
+
+101:35 run this P2 because this is finished and
+101:37 
+
+101:37 then the P1 will go in the io okay
+101:39 
+
+101:39 anyway it does not matter by the way P1
+101:41 
+
+101:41 will go in the IU let's not worry about
+101:42 
+
+101:42 it but after nine I think
+101:45 
+
+101:45 every of this process is available right
+101:46 
+
+101:46 I mean this has finished the four four i
+101:49 
+
+101:49 o this has finished the six IO so
+101:50 
+
+101:50 everyone is available at this point
+101:51 
+
+101:51 right so I will say
+101:54 
+
+101:54 that at this point P2 and P3 both are
+101:57 
+
+101:57 available
+101:59 
+
+101:59 is this fine to everyone
+102:01 
+
+102:01 see we were lucky that P1 P1 was the
+102:05 
+
+102:05 smallest one let's suppose that maybe
+102:08 
+
+102:08 okay I will modify this question a
+102:09 
+
+102:09 little later but let's now let's now
+102:11 
+
+102:11 continue maybe if the if the P2 is
+102:13 
+
+102:13 smaller than I mean it might be a
+102:15 
+
+102:15 problem to us right but anyway let's
+102:17 
+
+102:17 just continue with this so P1 was anyway
+102:19 
+
+102:19 smaller so it was seven so till 9 you
+102:21 
+
+102:21 will be running it now P2 and P3 are
+102:23 
+
+102:23 available now you will say the P2 is
+102:25 
+
+102:25 smaller so you will run it for 14 unit
+102:27 
+
+102:27 of time right you will run it for 14
+102:29 
+
+102:29 unit of time so what is uh what is this
+102:32 
+
+102:32 number
+102:33 
+
+102:33 fourteen plus nine is 23 right so you
+102:37 
+
+102:37 will be running till 23 and then you
+102:39 
+
+102:39 will be running P3 for 21 unit of time
+102:41 
+
+102:41 which is 40. 4. so that's that's what
+102:45 
+
+102:45 you will do and then there is an IO let
+102:48 
+
+102:48 me know that is clear to everyone
+102:50 
+
+102:50 right I mean you will be running uh IO
+102:52 
+
+102:52 also
+102:56 
+
+102:56 now what they're asking is that uh I
+102:59 
+
+102:59 mean after this P3 will be running some
+103:00 
+
+103:00 IO for three unit of time right I mean
+103:04 
+
+103:04 P2 will start running its IO here but
+103:06 
+
+103:06 that will get completed only the io is
+103:08 
+
+103:08 remaining for P2 P2 will will be doing
+103:10 
+
+103:10 the i o so this is basically uh CPU is
+103:13 
+
+103:13 blocked here right CPU is blocked here
+103:16 
+
+103:16 and till 47 you can say till 47 CPU is
+103:19 
+
+103:19 blocked something like this
+103:24 
+
+103:24 CP is again blocked till 46.
+103:27 
+
+103:27 so this is the complete execution
+103:30 
+
+103:30 right you should not only stop with 44
+103:32 
+
+103:32 you should stop with 47 because this is
+103:34 
+
+103:34 the complete execution
+103:35 
+
+103:35 now what they are saying that how much
+103:38 
+
+103:38 time CPU is uh
+103:40 
+
+103:40 percentage of the time CPUs remain ideal
+103:42 
+
+103:42 so CPUs remain ideal for two units of
+103:45 
+
+103:45 time here three unit of time here right
+103:47 
+
+103:47 so CPU is remaining ideal for 2 unit of
+103:49 
+
+103:49 time earlier then three unit of time out
+103:50 
+
+103:50 of 47 so this is 5 upon 47
+103:56 
+
+103:56 and if you just do the percentage it
+103:58 
+
+103:58 will be
+104:01 
+
+104:01 some percentage right so
+104:05 
+
+104:05 I think it will be 10 percentage so you
+104:07 
+
+104:07 can do the calculation it will be 10.6
+104:11 
+
+104:11 let me know if that is fine to everyone
+104:12 
+
+104:12 we will modify this question little a
+104:14 
+
+104:14 little bit just to have some variation
+104:15 
+
+104:15 but it's just fine
+104:23 
+
+104:23 okay so let's see the answer
+104:26 
+
+104:26 yes that's the correct answer right
+104:30 
+
+104:30 okay let me just modify this question a
+104:32 
+
+104:32 little bit let's suppose the uh the data
+104:34 
+
+104:34 is given and with some modified value
+104:36 
+
+104:36 Okay so
+104:42 
+
+104:42 let me have the data with some modified
+104:45 
+
+104:45 value
+104:51 
+
+104:51 let me say that uh
+104:56 
+
+104:56 this
+104:59 
+
+104:59 let's suppose that okay this is running
+105:01 
+
+105:01 two and then after 4 actually this will
+105:04 
+
+105:04 be three only uh sorry this will be 5
+105:07 
+
+105:07 and then let's suppose this is four okay
+105:10 
+
+105:10 okay suppose this is how I want to
+105:11 
+
+105:11 modify this which means that I am saying
+105:14 
+
+105:14 instead of 14 it is four now let's
+105:15 
+
+105:15 suppose that how this question proceeds
+105:17 
+
+105:17 so initially the CPU is ideal right so
+105:21 
+
+105:21 let me make CPU ideal
+105:26 
+
+105:26 for two unit of time CPU is ideal and
+105:28 
+
+105:28 then you are saying that for uh it wants
+105:31 
+
+105:31 to run uh I mean currently actually only
+105:33 
+
+105:33 this is available it wants to run seven
+105:35 
+
+105:35 unit of time and after four actually
+105:38 
+
+105:38 this will get over after four
+105:40 
+
+105:40 ah you have P1 and P2 with you right
+105:43 
+
+105:43 here P1 and P two both are available
+105:45 
+
+105:45 and you are running P1 till here
+105:47 
+
+105:47 remaining four P one is uh H5 right
+105:50 
+
+105:50 remaining for P1 is 5 and remaining for
+105:53 
+
+105:53 P2 is 4 only so which one you will run
+105:55 
+
+105:55 now
+105:57 
+
+105:57 you're getting a point
+105:59 
+
+105:59 which one you will run
+106:01 
+
+106:01 so obviously now you will be running P2
+106:03 
+
+106:03 so earlier if you notice I was
+106:05 
+
+106:05 continuously running P1 because P1 was
+106:07 
+
+106:07 actually smaller only but suddenly I got
+106:09 
+
+106:09 some smaller one so that's why I will be
+106:11 
+
+106:11 running P2
+106:13 
+
+106:13 I hope that is fine to everyone
+106:16 
+
+106:16 and then uh once it is finished at eight
+106:19 
+
+106:19 at that point in time I will be running
+106:22 
+
+106:22 maybe P1 and then I will be once P1 is
+106:24 
+
+106:24 finished uh at 13
+106:27 
+
+106:27 I will be running P3 and P3 let's
+106:29 
+
+106:29 suppose get finished at
+106:31 
+
+106:31 um
+106:32 
+
+106:32 35 right
+106:34 
+
+106:34 and then this would be 3 IO 38.
+106:38 
+
+106:38 so that's how I will be having
+106:41 
+
+106:41 let me know if that is fine to everyone
+106:44 
+
+106:44 okay so basically the execution now for
+106:47 
+
+106:47 the execution you need to take care that
+106:49 
+
+106:49 when other other processes are available
+106:51 
+
+106:51 and when you are running the other
+106:52 
+
+106:52 processors so you need to take care bit
+106:54 
+
+106:54 carefully
+106:57 
+
+106:57 okay I hope uh things are fine
+107:00 
+
+107:00 if there is any doubt you can let me
+107:02 
+
+107:02 know
+107:03 
+
+107:03 let's move further
+107:06 
+
+107:06 so maybe I want to solve uh since it is
+107:10 
+
+107:10 7 and we have spent enough time so
+107:14 
+
+107:14 maybe let me solve some good question
+107:22 
+
+107:23 this is easy question
+107:29 
+
+107:29 okay
+107:35 
+
+107:35 maybe let's solve this question this is
+107:37 
+
+107:37 one of the very good question what they
+107:39 
+
+107:39 are saying consider a uni processor
+107:41 
+
+107:41 system executing three tasks T1 T2 and
+107:43 
+
+107:43 tt3 Each of which is composed of
+107:46 
+
+107:46 infinite sequence of job
+107:48 
+
+107:48 for instance for instance which arrive
+107:50 
+
+107:50 periodically at interval of 3 7 and 20
+107:53 
+
+107:53 millisecond
+107:54 
+
+107:54 so they are saying consider a
+107:55 
+
+107:55 uniprocessor system executing three
+107:57 
+
+107:57 tasks so there are three tasks T1 T2 and
+107:59 
+
+107:59 T3
+108:01 
+
+108:01 Each of which is composed of infinite
+108:03 
+
+108:03 sequence of jobs which arrive
+108:05 
+
+108:05 periodically at interval of 3 7 and 20
+108:07 
+
+108:07 milliseconds
+108:09 
+
+108:09 respectively which means that in every
+108:12 
+
+108:12 three milliseconds you have you have
+108:14 
+
+108:14 some job for T1 and every uh seven
+108:17 
+
+108:17 milliseconds there is some job that you
+108:18 
+
+108:18 want to run and in this T2 there in
+108:20 
+
+108:20 every 20 millisecond there is some job
+108:22 
+
+108:22 that you want to run 43. the priority of
+108:24 
+
+108:24 each task is inverse office period
+108:27 
+
+108:27 okay which means that 20 is having uh 20
+108:31 
+
+108:31 is having since it is the highest period
+108:34 
+
+108:34 so 20 is having the lowest priority
+108:35 
+
+108:35 three is having the highest priority
+108:37 
+
+108:37 right if it is higher it is I mean the
+108:39 
+
+108:39 pride is lower so basically it is having
+108:41 
+
+108:41 the highest priority
+108:48 
+
+108:48 and the available tasks that are
+108:50 
+
+108:50 scheduled in uh schedule in order of the
+108:52 
+
+108:52 priority which is the highest priority
+108:54 
+
+108:54 task you will be doing first right each
+108:55 
+
+108:56 instance of T1 and T2 T3 requires an
+108:58 
+
+108:58 execution of one two and four
+108:59 
+
+108:59 milliseconds
+109:00 
+
+109:00 so basically
+109:03 
+
+109:03 okay so in every three three
+109:05 
+
+109:05 milliseconds you will be having some
+109:06 
+
+109:06 task of T1 and that will be uh like
+109:09 
+
+109:09 based on this you will be deciding
+109:10 
+
+109:10 actually so that will be having one
+109:12 
+
+109:12 millisecond of task that will be having
+109:14 
+
+109:14 this will be having two milliseconds of
+109:16 
+
+109:16 task that this will be having four
+109:17 
+
+109:17 milliseconds of task given that all
+109:19 
+
+109:19 tasks initially arrive at the beginning
+109:20 
+
+109:20 of the first millisecond and task
+109:23 
+
+109:23 preemption are allowed the first
+109:25 
+
+109:25 instance of T3 completes its execution
+109:27 
+
+109:27 at the end of which millisecond
+109:29 
+
+109:29 so they are saying the first instance of
+109:31 
+
+109:31 T3 so at average at every three
+109:34 
+
+109:34 millisecond at every seven milliseconds
+109:36 
+
+109:36 there is some instance that keep on
+109:38 
+
+109:38 coming
+109:39 
+
+109:39 right and then they are saying that
+109:41 
+
+109:41 initially initially at one millisecond
+109:43 
+
+109:43 only all of the instances T1 T2 T3 are
+109:48 
+
+109:48 coming
+109:48 
+
+109:48 T1 will take one millisecond T2 will
+109:51 
+
+109:51 take two millisecond T3 will take four
+109:52 
+
+109:52 millisecond right initially all of them
+109:54 
+
+109:54 are available
+109:55 
+
+109:56 and the time is starting from one not
+109:57 
+
+109:57 from zero I mean if you want you're
+109:59 
+
+109:59 going to start from 0 0 to 1 will be
+110:00 
+
+110:00 just idle it is just like Offset you can
+110:03 
+
+110:03 say right so initially
+110:06 
+
+110:06 everyone is available then it will look
+110:08 
+
+110:08 at one to four then once I once I finish
+110:11 
+
+110:11 this one to four then what will happen
+110:13 
+
+110:13 like after you know three milliseconds
+110:15 
+
+110:15 so after after three millisecond maybe
+110:17 
+
+110:17 uh this is one and then at four at four
+110:20 
+
+110:20 I will say uh the Steven will again be
+110:23 
+
+110:23 available right
+110:25 
+
+110:25 and after seven which means at eight
+110:28 
+
+110:28 at eight t two will again be available
+110:30 
+
+110:30 and after
+110:32 
+
+110:32 um after 20 which means at 21 T3 will
+110:35 
+
+110:35 again be available so here T2 will again
+110:38 
+
+110:38 be T1 will again be available here T2
+110:40 
+
+110:40 will again be available here and T3 will
+110:43 
+
+110:43 again be available here right
+110:44 
+
+110:44 so this is what it is happening
+110:47 
+
+110:47 now what they are asking is that
+110:55 
+
+110:55 task prevention and a lot of the first
+110:56 
+
+110:56 Institute even completes the execution
+110:58 
+
+110:58 okay the first instance which is
+111:00 
+
+111:00 recurring four millisecond it will get
+111:02 
+
+111:02 completed when so initially everyone is
+111:04 
+
+111:05 available it requires one it required
+111:06 
+
+111:06 two it required four I will be obviously
+111:08 
+
+111:08 running home I will be running T1 right
+111:11 
+
+111:11 because it is having the best priority
+111:13 
+
+111:13 so I will be running one two two T1
+111:16 
+
+111:16 okay
+111:18 
+
+111:18 now
+111:21 
+
+111:21 table is completed
+111:23 
+
+111:23 okay it will again be available here but
+111:26 
+
+111:26 but let's not worry about it T2 wants to
+111:29 
+
+111:29 run
+111:30 
+
+111:30 for two milliseconds so uh I will be
+111:32 
+
+111:32 running T2
+111:33 
+
+111:33 from 2 to 4 right from this 2 to 4 I
+111:36 
+
+111:36 will be running T2 only
+111:38 
+
+111:38 so from 2 to 4 I will be running T2
+111:41 
+
+111:41 now T2 is also completed
+111:43 
+
+111:43 it will get appeared at eight that's
+111:45 
+
+111:45 perfectly fine
+111:46 
+
+111:46 right now at this moment
+111:49 
+
+111:49 T1 got appeared again and obviously I
+111:52 
+
+111:52 have T3 also right
+111:54 
+
+111:54 obviously I have T3 now now since I have
+111:56 
+
+111:56 T1 and T3 both choices right so uh again
+111:60 
+
+111:60 now I have T1 and T3 both choices so
+112:02 
+
+112:02 basically I will be running
+112:04 
+
+112:04 I will be uh I will be just running T1
+112:07 
+
+112:07 because T1 is having the Lesser priority
+112:09 
+
+112:09 so I will be running T1 from 4 to 5.
+112:18 
+
+112:18 right and T1 get completed T2 is also
+112:21 
+
+112:21 not there now I have the T3 good thing
+112:23 
+
+112:23 right now at five it is the first time I
+112:25 
+
+112:26 am having the T3 I mean I I had T3 here
+112:28 
+
+112:28 also I I had T3 at every moment but it's
+112:31 
+
+112:31 the first time I can run this
+112:33 
+
+112:33 okay
+112:35 
+
+112:35 now since T1 just got finished it will
+112:37 
+
+112:37 be appearing after uh since it just got
+112:40 
+
+112:40 finished it will once I finish this even
+112:41 
+
+112:41 it will be appearing appearing here
+112:43 
+
+112:43 right T1 will be appearing here
+112:45 
+
+112:45 now between five to eight I am very
+112:47 
+
+112:47 peacefully very peacefully I can run T3
+112:50 
+
+112:50 let me know that is fine to everyone
+112:53 
+
+112:53 right see you need to just take care
+112:55 
+
+112:55 that if something is getting finished
+112:57 
+
+112:57 then where you need to start it again
+113:01 
+
+113:01 yes so between five to eight I think
+113:03 
+
+113:03 very peacefully I can run uh this one
+113:05 
+
+113:05 let me know if if you are understanding
+113:08 
+
+113:08 it
+113:10 
+
+113:10 so let's just run
+113:14 
+
+113:14 okay can I run this T3 or there is
+113:16 
+
+113:16 something now
+113:17 
+
+113:17 see T1 I will be running
+113:20 
+
+113:20 uh that is fine then T2i will be running
+113:22 
+
+113:22 till uh three
+113:26 
+
+113:26 okay let me just check
+113:28 
+
+113:28 T2 I've been running till 4
+113:33 
+
+113:33 so initially it is it is the case let me
+113:36 
+
+113:36 quickly check if the things are fine
+113:37 
+
+113:37 till this point so from one to two I
+113:39 
+
+113:39 will be running T1 and then T1 will get
+113:42 
+
+113:42 up here after at four only right then
+113:45 
+
+113:45 uh then at two T2 will be running two
+113:48 
+
+113:48 then two to four I will be running T2
+113:50 
+
+113:50 it will get up here
+113:52 
+
+113:52 4 plus
+113:55 
+
+113:55 4 plus 7 at 11 right
+114:02 
+
+114:02 and then why I have written T2 here
+117:41 
+
+117:41 okay I think you can hear me now right
+117:48 
+
+117:48 cool
+117:51 
+
+117:51 uh you please quickly confirm if you can
+117:54 
+
+117:54 hear me now
+118:08 
+
+118:08 okay I think my my voice is audible
+118:10 
+
+118:10 right
+118:12 
+
+118:12 let me just continue so basically uh
+118:15 
+
+118:15 like I was saying that even will be
+118:16 
+
+118:16 running from one to two at this
+118:17 
+
+118:17 initially everyone is available then
+118:19 
+
+118:19 after uh after that even completion you
+118:22 
+
+118:22 will be running this T2
+118:24 
+
+118:24 after the Steven completion you will be
+118:26 
+
+118:26 running T2 and then T2 will run 2 unit
+118:28 
+
+118:28 of time and then uh then it will also
+118:30 
+
+118:30 get completed then you can run T3
+118:32 
+
+118:32 because T1 was available at 5 right
+118:36 
+
+118:36 T1 is available at 5.
+118:39 
+
+118:39 Okay so
+118:46 
+
+118:46 so T1 uh I mean they're saying that even
+118:49 
+
+118:49 repeats in every three milliseconds even
+118:52 
+
+118:52 uh T1 run for like if you if you are
+118:54 
+
+118:54 having a doubt that why it is available
+118:55 
+
+118:55 because they are saying that see here
+118:60 
+
+118:60 composed of this the interval is this
+119:02 
+
+119:02 respect to the priority of each task is
+119:03 
+
+119:03 inverse of its period and then T1
+119:06 
+
+119:06 requires one two unit of time yeah which
+119:09 
+
+119:09 arrived periodically at the interval of
+119:10 
+
+119:10 3 7 and 20 milliseconds
+119:15 
+
+119:15 okay see they're saying this array
+119:17 
+
+119:17 predict liver 3 7 and 20 millisecond
+119:19 
+
+119:19 which means
+119:20 
+
+119:20 uh okay uh that's the okay the way I am
+119:23 
+
+119:23 interpreting it is is not the same that
+119:24 
+
+119:24 they are saying they are saying that it
+119:26 
+
+119:26 will it will arrive periodically at
+119:28 
+
+119:28 three right it is fixed that it will
+119:29 
+
+119:29 arrive at every three it is irrespective
+119:31 
+
+119:31 that when it is getting finished okay so
+119:35 
+
+119:35 it is it is arriving irrespective when
+119:37 
+
+119:37 it is getting finished which means it
+119:38 
+
+119:38 will arrive uh if it is arriving at uh
+119:40 
+
+119:40 let's suppose
+119:42 
+
+119:42 uh at whatever time it is arriving then
+119:44 
+
+119:44 it will arrive after after three
+119:46 
+
+119:46 milliseconds it will arrive irrespective
+119:48 
+
+119:48 that uh that at what time it is getting
+119:50 
+
+119:50 finished which means if T1 T2 T3 these
+119:54 
+
+119:54 are the three processes that I have then
+119:56 
+
+119:56 they are saying that T1 is arriving if
+119:59 
+
+119:59 it is arriving at one right initially it
+120:01 
+
+120:01 is arriving at one initially it is
+120:03 
+
+120:03 arriving at one right so let's suppose
+120:04 
+
+120:04 initially these are arriving at one now
+120:06 
+
+120:06 at every three it will arrive at four
+120:08 
+
+120:08 millisecond also it will it will be
+120:09 
+
+120:09 there at 7 it will be there at 10 it
+120:12 
+
+120:12 will be there and then at uh eight it
+120:14 
+
+120:14 will be there at uh at 15 it will be
+120:17 
+
+120:17 there something like this right and then
+120:19 
+
+120:19 at 22 it will be there and similarly at
+120:21 
+
+120:21 21 it will be there at 41 it will be
+120:24 
+
+120:24 there at 61 it will be there something
+120:26 
+
+120:26 like this
+120:27 
+
+120:27 so at 4 irrespective what I am doing at
+120:30 
+
+120:30 4 like T1 will again be arrived okay so
+120:33 
+
+120:33 this makes the question I think little
+120:34 
+
+120:35 easier Maybe
+120:37 
+
+120:37 so T1 will be arriving at every every
+120:39 
+
+120:39 point in time so sorry about it so maybe
+120:42 
+
+120:42 I can say
+120:48 
+
+120:48 if the interpretation is like this the
+120:50 
+
+120:50 T1 is arriving at at one four seven ten
+120:53 
+
+120:53 something like this right okay
+120:55 
+
+120:55 so uh now at four like do you have run
+120:59 
+
+120:59 the this T2 now you will be having T1
+121:02 
+
+121:02 and T3 again because T3 you have not run
+121:05 
+
+121:05 any anything and then T1 will again get
+121:07 
+
+121:07 a bear right so at four the T1 will
+121:10 
+
+121:10 again get appeared let me know if that
+121:12 
+
+121:12 is fine to everyone
+121:14 
+
+121:14 right so now you will run T1
+121:22 
+
+121:22 see uh let me again read the question
+121:24 
+
+121:24 they are saying end of which
+121:26 
+
+121:26 which arrive periodically will the
+121:28 
+
+121:28 interval of three yeah at the interval
+121:29 
+
+121:29 of 3 7 and 20 millisecond
+121:32 
+
+121:32 cool so now T1 is again available and T3
+121:34 
+
+121:35 is available so you will be running T1
+121:36 
+
+121:36 only 4 4 to 5 right you will be running
+121:39 
+
+121:39 T1 only
+121:41 
+
+121:41 now at 5 you only have T3 so this is the
+121:45 
+
+121:45 first time you will be running T3
+121:47 
+
+121:47 right so at five you do not have uh T2
+121:50 
+
+121:50 T2 will appear at eight so from 5 to 8
+121:52 
+
+121:52 you can run this T3
+121:55 
+
+121:55 from 5 to 8 right
+121:58 
+
+121:58 which means uh you can run this uh three
+122:01 
+
+122:01 unit of time okay sorry nuclear time
+122:03 
+
+122:03 only one unit time is remaining now at
+122:06 
+
+122:06 eight
+122:06 
+
+122:06 two will again get up here sorry uh in
+122:09 
+
+122:09 between this T1 will appear I'm sorry
+122:11 
+
+122:11 about it so T3 will be running from 5 to
+122:14 
+
+122:14 7
+122:15 
+
+122:15 from 5 to 7 this is T3 and then at this
+122:19 
+
+122:19 point in time you have T3 which is
+122:22 
+
+122:22 remaining and T1 will again be appearing
+122:24 
+
+122:24 right
+122:25 
+
+122:25 so now you will run this T1 from 7 to 8
+122:28 
+
+122:28 and then at this point in time T3 is
+122:31 
+
+122:31 already there which you have Run 2 unit
+122:33 
+
+122:33 of time and 2 is remaining then T3 is
+122:36 
+
+122:36 already there then T2 will again be
+122:37 
+
+122:37 appearing
+122:39 
+
+122:39 at 8. so you will be obviously running
+122:41 
+
+122:41 T2
+122:42 
+
+122:42 410 410 and then T2 will get finished
+122:45 
+
+122:45 then you will say at this point in time
+122:48 
+
+122:48 a tent even will again be appearing and
+122:50 
+
+122:50 then T3 is already there right
+122:53 
+
+122:53 so uh now T1 between T1 and T3 you will
+122:57 
+
+122:57 choose T1 and then uh maybe you are
+122:60 
+
+122:60 running this just till 11 and then uh I
+123:03 
+
+123:03 mean that even will not be there so
+123:05 
+
+123:05 basically at 11 only T3 is there
+123:08 
+
+123:08 only T Series here right I think till 15
+123:11 
+
+123:11 T3 you can run
+123:15 
+
+123:15 so since only T3 is there so you can run
+123:18 
+
+123:18 this T3 uh from 11 to 14 because only
+123:21 
+
+123:21 this is remembering so till 14 you can
+123:23 
+
+123:23 run
+123:24 
+
+123:24 so I think uh that's how we can solve
+123:26 
+
+123:26 this question right so what they are
+123:28 
+
+123:28 asking
+123:29 
+
+123:29 they are asking is that
+123:33 
+
+123:33 first instance of T2 T3 will get
+123:36 
+
+123:36 completed
+123:38 
+
+123:38 okay
+123:43 
+
+123:43 sorry uh till 13 you can run this
+123:47 
+
+123:47 because there's only two units of left
+123:50 
+
+123:50 so I think our answer should be 13.
+123:53 
+
+123:53 right
+123:57 
+
+123:57 okay answer is 12.
+124:00 
+
+124:00 let me see why the answer is 12.
+124:05 
+
+124:05 we're starting from 0 no process is
+124:07 
+
+124:08 available at t equal to 2 T 2 runs
+124:10 
+
+124:10 because it has a higher priority and
+124:13 
+
+124:13 so T1 T2 T3
+124:16 
+
+124:16 T1 T2 and then here they are running T3
+124:21 
+
+124:21 sorry T1 T2 T2
+124:23 
+
+124:23 okay they have shown just one one T1 T2
+124:27 
+
+124:27 T2 T1 T3 T1 T2 T2 okay t22 times and
+124:31 
+
+124:31 then T1
+124:32 
+
+124:32 and then T3 two times then T3 2 times
+124:35 
+
+124:35 then T1 T2 T2 then T1 T2 T2 2 times
+124:40 
+
+124:40 because 2 unit of time then T1
+124:43 
+
+124:43 and T3 T3 right
+124:45 
+
+124:45 yeah that is 13. so is there any
+124:48 
+
+124:48 calculation mistake
+124:51 
+
+124:51 one two two four five six seven
+124:55 
+
+124:55 eight
+124:56 
+
+124:56 ten eleven
+125:09 
+
+125:09 at t equal to 12 T3 continues running
+125:12 
+
+125:12 because no instance of
+125:16 
+
+125:16 foreign
+125:20 
+
+125:20 but it gets completed at 13 right
+125:28 
+
+125:28 at 11 also it is running
+125:34 
+
+125:34 I think there is something that is there
+125:42 
+
+125:42 okay there is T1
+125:48 
+
+125:48 actually these numbers I'm not sure how
+125:51 
+
+125:51 they have written these numbers this is
+125:53 
+
+125:53 from 0 to 1 right this zero means what I
+125:55 
+
+125:55 mean it should be 0 to 1 and then one to
+125:57 
+
+125:57 two then this is 3 and this is 4 5 6 7 8
+126:02 
+
+126:02 9 10 11 12 and then thirteen
+126:15 
+
+126:15 isn't it getting completed 13
+126:22 
+
+126:22 given that all tasks initially arrived
+126:24 
+
+126:24 at the beginning of the first
+126:25 
+
+126:25 millisecond task prevention are allowed
+126:27 
+
+126:27 the first initial Theory completely
+126:29 
+
+126:29 execution at the end of
+126:37 
+
+126:37 at the end of 13 millisecond height
+126:45 
+
+126:45 okay
+126:46 
+
+126:46 um I'm not sure why they are saying tall
+127:03 
+
+127:03 anyway this is one aptitude question
+127:05 
+
+127:05 maybe maybe you can look it later uh
+127:08 
+
+127:08 saying counting should start from zero
+127:10 
+
+127:10 as you're saying beginning of the first
+127:12 
+
+127:12 millisecond
+127:17 
+
+127:17 beginning of the first millisecond
+127:22 
+
+127:22 um
+127:26 
+
+127:26 given that all tasks arrive at the
+127:28 
+
+127:28 beginning of the first millisecond
+127:35 
+
+127:35 yeah I think you're right
+127:40 
+
+127:40 hmm
+127:41 
+
+127:41 yeah I think you're right so basically
+127:43 
+
+127:43 this is the first millisecond right I
+127:45 
+
+127:45 mean this is the first millisecond this
+127:46 
+
+127:46 is the second millisecond there's a
+127:47 
+
+127:47 third millisecond and then they are
+127:49 
+
+127:49 saying that uh that all processor are
+127:52 
+
+127:52 arriving not at the first millisecond
+127:53 
+
+127:53 beginning of the first mission so this
+127:55 
+
+127:55 is the first millisecond and all
+127:57 
+
+127:57 processors are arriving here processes
+127:59 
+
+127:59 are arriving here right so processes
+128:04 
+
+128:04 or
+128:05 
+
+128:05 arriving
+128:07 
+
+128:07 at t equal to zero only this is the
+128:09 
+
+128:09 beginning of the first millisecond this
+128:10 
+
+128:10 is the first millisecond and the
+128:12 
+
+128:12 beginning of the first millisecond I
+128:13 
+
+128:13 think they should be we should be
+128:14 
+
+128:14 starting from zero so this diagram is
+128:16 
+
+128:16 little misleading okay I don't think
+128:18 
+
+128:18 this diagram is correct because the
+128:20 
+
+128:20 processor arriving here only right
+128:23 
+
+128:23 I mean this diagram and the explanation
+128:24 
+
+128:24 are not uh not matching with each other
+128:27 
+
+128:27 so at 13 you are finishing and then at
+128:30 
+
+128:30 the uh just for the sake of answer they
+128:32 
+
+128:32 are saying it is told so this answer
+128:34 
+
+128:34 needs to be modified according to me
+128:35 
+
+128:35 okay so I think they are saying at the
+128:37 
+
+128:37 beginning of the first millisecond so
+128:39 
+
+128:39 this is the first millisecond this is
+128:41 
+
+128:41 second millisecond and beginning of the
+128:43 
+
+128:43 first millisecond is this one only right
+128:45 
+
+128:45 so maybe I I think we should shift it uh
+128:47 
+
+128:47 one left so that's why t equal to always
+128:49 
+
+128:49 answer right
+128:51 
+
+128:51 okay
+128:53 
+
+128:53 so I hope you understood it but yeah it
+128:55 
+
+128:55 was a good question
+128:57 
+
+128:57 so anyway uh let's just continue uh
+128:60 
+
+128:60 continue with the different topic uh
+129:01 
+
+129:01 tomorrow and tomorrow we will be
+129:03 
+
+129:03 starting synchronization most probably
+129:04 
+
+129:04 right so in the scheduling most of the
+129:07 
+
+129:07 problems are easy only like there could
+129:09 
+
+129:09 be some aptitude kind of problem I hope
+129:11 
+
+129:11 I have given you the different flavor of
+129:12 
+
+129:12 the questions which means that uh like I
+129:15 
+
+129:15 have chosen the question which is
+129:16 
+
+129:16 related to IO best I've chosen the
+129:18 
+
+129:18 question uh some questions which are
+129:20 
+
+129:20 dealing with the different different
+129:21 
+
+129:21 type of strategies okay round dropping
+129:23 
+
+129:23 and and uh round roaming are you watched
+129:25 
+
+129:25 fcfs I almost like that and how to
+129:27 
+
+129:27 calculate the CPU utilization right so
+129:30 
+
+129:30 we will be just continuing with uh
+129:31 
+
+129:32 different questions in the next lecture
+129:34 
+
+129:34 right
+129:34 
+
+129:34 please comment it out if you have
+129:36 
+
+129:36 understood everything if you have
+129:37 
+
+129:37 understood like uh what is the
+129:39 
+
+129:39 difference between mlfq okay multi-level
+129:41 
+
+129:41 feedback queue and multi-level Q what is
+129:43 
+
+129:43 this and if you have liked the question
+129:44 
+
+129:44 please comment it out that yes
+129:46 
+
+129:46 understood okay
+129:48 
+
+129:48 so I will upload the upload this PDF
+129:50 
+
+129:50 there are some more questions which are
+129:52 
+
+129:52 some gate byq so you can solve those
+129:53 
+
+129:53 Gateway Keys later but anyway this get
+129:55 
+
+129:55 gate payback quiz are also available uh
+129:57 
+
+129:57 also available on the get or flow so you
+130:00 
+
+130:00 can directly try from there also right
+130:03 
+
+130:03 okay cool thank you everyone thank you
+130:06 
+
+130:06 so much take care bye
